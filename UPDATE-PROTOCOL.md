@@ -3,16 +3,16 @@
 How the Ortho app's knowledge base stays current. A scheduled Claude routine (monthly) runs
 this protocol; it can also be run on demand by asking Claude to "run the ortho evidence sweep".
 
-The knowledge-base monographs live in `apps/ortho/src/content/diagnoses/` (36 files, one per
+The knowledge-base monographs live in `src/content/diagnoses/` (36 files, one per
 diagnosis cluster, each tagged with a `specialty:` frontmatter key). Atomic articles extracted
-from them live in `apps/ortho/src/content/classifications/` and `.../techniques/` — those two
+from them live in `src/content/classifications/` and `.../techniques/` — those two
 directories also contain the user's own hand-written articles, so edit only files that clearly
 derive from a monograph (they end with a "*Full context: … in the Diagnoses section.*" line).
 The checklists and notes categories are the user's own and are NEVER touched by this protocol.
 
 ## Procedure
 
-1. **Inventory.** List all monographs in `apps/ortho/src/content/diagnoses/` and read each
+1. **Inventory.** List all monographs in `src/content/diagnoses/` and read each
    file's frontmatter (`title`, `specialty`, `updated`).
 2. **Sweep.** For each specialty, search for publications since the oldest `updated` date in
    that specialty:
@@ -30,7 +30,7 @@ The checklists and notes categories are the user's own and are NEVER touched by 
    - If the change affects a classification or technique that has an extracted article in
      `classifications/` or `techniques/`, update that article to match.
    - Bump `updated:` in the frontmatter.
-4. **Verify.** `cd apps/ortho && npm install && npm run build` must pass.
+4. **Verify.** `npm install && npm run build` (from the repo root) must pass.
 5. **Deliver.** Commit to a branch (`claude/ortho-evidence-sweep-YYYY-MM`), push, and open a
    PR summarizing per-specialty changes so they can be reviewed before merge.
 6. **No-op months are fine.** If nothing practice-changing surfaced, report that and skip the PR.

@@ -1,0 +1,29 @@
+name: Test
+
+# Markdown rendering tests and a build (which regenerates the content index).
+# Runs on its own for branches and pull requests, and is called by deploy.yml
+# and android.yml so nothing ships from main while it is red.
+on:
+  push:
+    branches-ignore: [main, gh-pages]
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Markdown tests
+        run: npm test
+      - name: Build
+        run: npm run build

@@ -4,7 +4,7 @@ tags: meta, howto, formatting
 ---
 
 This app has no built-in editor. All content is Markdown files that live in
-the repo at `apps/ortho/src/content/<category>/<slug>.md` and get bundled
+the Ortho repo at `src/content/<category>/<slug>.md` and get bundled
 into the app at build time — so once deployed, every article works fully
 offline.
 

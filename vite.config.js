@@ -26,7 +26,7 @@ function contentIndex() {
 export default defineConfig(({ mode }) => ({
   plugins: [contentIndex(), react(), sharedSw({ name: 'ortho' })],
   json: { stringify: true },
-  base: mode === 'android' ? './' : '/life-architecture/ortho/',
+  base: mode === 'android' ? './' : '/Ortho/',
   resolve: {
     alias: { '@shared': path.resolve(__dirname, 'node_modules/@lulushu12/la-shared/src') },
     dedupe: ['react', 'react-dom', '@capacitor/core', '@capacitor/app', '@capacitor/local-notifications'],

@@ -88,7 +88,7 @@ export default function Home({ store, setStore, onOpenCategory, onOpenArticle, o
 
       <p className="hint small footernote">
         "+ New article" writes are stored on this device (back them up with Export). For the permanent
-        shared library, edit the Markdown files in apps/ortho/src/content/ on GitHub; changes deploy
+        shared library, edit the Markdown files in src/content/ of the Ortho repo on GitHub; changes deploy
         automatically.
       </p>
     </div>

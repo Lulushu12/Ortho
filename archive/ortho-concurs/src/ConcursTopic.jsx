@@ -54,7 +54,7 @@ export default function ConcursTopic({ topicId, store, setStore, initialMode, on
       {!c && (
         <p className="hint">
           Materialul pentru acest subiect nu a fost încă generat. Fișierul lipsește din
-          apps/ortho/src/content/concurs/.
+          src/content/concurs/.
         </p>
       )}
 

@@ -61,11 +61,12 @@ question and `s` a script step; `due` and `at` are epoch ms, `interval` is days.
 ## Re-enabling
 
 1. Move the files back:
-   `mv content/concurs ../../apps/ortho/src/content/`,
-   `mv src/*.js src/*.jsx ../../apps/ortho/src/`, and append
-   `src/concurs.css` to the end of `apps/ortho/src/styles.css`.
+   `mv content/concurs ../../src/content/`,
+   `mv src/*.js src/*.jsx ../../src/`, and append
+   this folder's `src/concurs.css` to the end of the app's `src/styles.css`
+   (at the repo root).
 2. Exclude the folder from the reference library: in
-   `apps/ortho/scripts/build-index.mjs` skip the `concurs` category when
+   `scripts/build-index.mjs` skip the `concurs` category when
    walking `src/content/` (it was `if (category === "concurs") continue;` in
    `buildArticles()` of `src/content.js` before the index was generated at
    build time).
