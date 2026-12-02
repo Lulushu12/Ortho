@@ -41,3 +41,5 @@ The checklists and notes categories are the user's own and are NEVER touched by 
 - Prefer primary sources over news coverage.
 - Note evidence level where meaningful (RCT, meta-analysis, guideline strength).
 - Never delete older evidence bullets — they form a running changelog of practice.
+- Never edit or add diagrams (`src/figures/`, `![...](figures/...)` lines). If new evidence
+  changes what a diagram shows, say so in the PR description for the user to review.

@@ -12,6 +12,10 @@ The Garden classification grades femoral neck fractures by degree of displacemen
 
 ## Types
 
+![Garden types I to IV on a schematic AP view of the right hip: I incomplete and valgus impacted, II complete and undisplaced, III complete with the head tilted into varus but still in contact, IV complete and fully displaced with the head back in line with the acetabulum](figures/garden-classification.svg)
+
+*Follow the blue lines: in I they bend into valgus, in II they run straight across the fracture, in III the head's lines tilt into varus, and in IV the head's lines match the acetabulum again instead of the neck.*
+
 | Type | Definition | Treatment implication |
 |---|---|---|
 | **I** | Incomplete/valgus-impacted fracture | Lowest AVN risk; in situ percutaneous screw fixation; can be treated somewhat less urgently but still within the 24–48 h window |

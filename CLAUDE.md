@@ -16,6 +16,11 @@ user writes in the app, which live only on the device (localStorage
   `notes` categories (the user's own) and never invents citations.
 - `archive/ortho-concurs/` is the specialist-exam section removed from the app
   in September 2026, with its own restore steps. It is not built.
+- Diagrams are hand-drawn SVGs in `src/figures/`, referenced from Markdown as
+  `![alt](figures/<name>.svg)` and resolved to hashed asset URLs by
+  `src/figures.js` (so they are precached and work in the APK). They are
+  schematic, drawn for the dark theme, and each one is reviewed by the user
+  for anatomy before it ships.
 - `src/content/notes/how-to-add-content.md` documents the content format for
   the user; keep it in step with the renderer.
 

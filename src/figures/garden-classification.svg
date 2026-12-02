@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 676" width="420" height="676" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Garden classification of femoral neck fractures, types I to IV</title>
+  <desc>Schematic AP view of a right hip in four panels. The femoral head sits in the acetabulum. Blue lines are the primary compressive trabeculae, red lines are the fracture. Type I: incomplete fracture, head tilted into valgus and impacted on the neck. Type II: complete fracture, no displacement, trabeculae in line across the fracture. Type III: complete fracture, partly displaced, head tilted into varus so its trabeculae no longer line up with the neck or the acetabulum. Type IV: complete fracture, fully displaced, no contact between fragments, head trabeculae back in line with the acetabulum.</desc>
+  <!--
+    Geometry (local panel coordinates, before the +22 vertical shift):
+    head centre H = (130,70), r = 28; neck axis 40 deg below horizontal
+    (neck-shaft angle 130 deg); fracture plane perpendicular to the neck axis
+    at 24 units from H. Compressive trabeculae run 20 deg off vertical
+    (Garden alignment index 160 deg on AP). Each type only moves the two
+    fragment groups; the shapes themselves are shared in <defs>.
+  -->
+  <defs>
+    <path id="distal" d="M100,71.6 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L123.2,99.2 Z"/>
+    <path id="head" d="M100,71.6 L102,70 A28,28 0 1 1 125.14,97.58 L123.2,99.2 Z"/>
+    <path id="pelvis" d="M98.1,61.5 A33,33 0 1 1 159.9,83.9 C166,90 170,98 166,105 C178,100 184,80 188,58 L196,-22 L58,-22 C72,14 88,44 98.1,61.5 Z"/>
+    <clipPath id="cDistal"><use href="#distal"/></clipPath>
+    <clipPath id="cHead"><use href="#head"/></clipPath>
+    <clipPath id="cPelvis"><use href="#pelvis"/></clipPath>
+    <g id="trab" fill="none" stroke-linecap="round">
+      <line x1="83.36" y1="151.1" x2="148.34" y2="-27.5"/>
+      <line x1="89.0" y1="153.15" x2="153.98" y2="-25.45"/>
+      <line x1="94.64" y1="155.2" x2="159.62" y2="-23.4"/>
+      <line x1="100.28" y1="157.25" x2="165.26" y2="-21.35"/>
+      <line x1="105.92" y1="159.3" x2="170.9" y2="-19.3"/>
+    </g>
+    <!-- Pelvis with its trabeculae: never moves -->
+    <g id="acetabulum">
+      <use href="#pelvis" fill="#1b2740" stroke="#4a5d82" stroke-width="1.2"/>
+      <g clip-path="url(#cPelvis)"><use href="#trab" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1.4"/></g>
+    </g>
+    <g id="distalFrag">
+      <use href="#distal" fill="#26344f" stroke="#9fb0cf" stroke-width="1.4" stroke-linejoin="round"/>
+      <g clip-path="url(#cDistal)"><use href="#trab" stroke="#60a5fa" stroke-width="1.6"/></g>
+    </g>
+    <g id="headFrag">
+      <use href="#head" fill="#26344f" stroke="#9fb0cf" stroke-width="1.4" stroke-linejoin="round"/>
+      <g clip-path="url(#cHead)"><use href="#trab" stroke="#60a5fa" stroke-width="1.6"/></g>
+    </g>
+    <clipPath id="panel"><rect x="0" y="0" width="200" height="226"/></clipPath>
+  </defs>
+
+  <rect width="420" height="676" rx="10" fill="#131c2e"/>
+
+  <!-- Row 1: non-displaced -->
+  <text x="14" y="20" fill="#8b98b3" font-size="11.5" font-weight="600" letter-spacing="0.8">NON-DISPLACED (I, II)</text>
+  <line x1="164" y1="16" x2="406" y2="16" stroke="#24314d"/>
+
+  <!-- Type I -->
+  <g transform="translate(5,28)">
+    <g clip-path="url(#panel)"><g transform="translate(0,22)">
+      <use href="#acetabulum"/>
+      <g transform="translate(10.4,0.6)"><use href="#distalFrag"/></g>
+      <g transform="rotate(-20 130 70)">
+        <use href="#headFrag"/>
+        <line x1="100" y1="71.6" x2="111.6" y2="85.4" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+    </g></g>
+    <text x="100" y="244" text-anchor="middle" fill="#e6ecf7" font-size="15" font-weight="700">Type I</text>
+    <text x="100" y="261" text-anchor="middle" fill="#e6ecf7" font-size="12">Incomplete, valgus impacted</text>
+    <text x="100" y="276" text-anchor="middle" fill="#8b98b3" font-size="11">Head trabeculae tilted into valgus</text>
+  </g>
+
+  <!-- Type II -->
+  <g transform="translate(215,28)">
+    <g clip-path="url(#panel)"><g transform="translate(0,22)">
+      <use href="#acetabulum"/>
+      <use href="#distalFrag"/>
+      <use href="#headFrag"/>
+      <line x1="100" y1="71.6" x2="123.2" y2="99.2" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+    </g></g>
+    <text x="100" y="244" text-anchor="middle" fill="#e6ecf7" font-size="15" font-weight="700">Type II</text>
+    <text x="100" y="261" text-anchor="middle" fill="#e6ecf7" font-size="12">Complete, undisplaced</text>
+    <text x="100" y="276" text-anchor="middle" fill="#8b98b3" font-size="11">Trabeculae in line across fracture</text>
+  </g>
+
+  <!-- Row 2: displaced -->
+  <text x="14" y="330" fill="#8b98b3" font-size="11.5" font-weight="600" letter-spacing="0.8">DISPLACED (III, IV)</text>
+  <line x1="138" y1="326" x2="406" y2="326" stroke="#24314d"/>
+
+  <!-- Type III -->
+  <g transform="translate(5,338)">
+    <g clip-path="url(#panel)"><g transform="translate(0,22)">
+      <use href="#acetabulum"/>
+      <g transform="translate(-11.7,-5.6)">
+        <use href="#distalFrag"/>
+        <line x1="100" y1="71.6" x2="123.2" y2="99.2" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+      <g transform="rotate(25 130 70)">
+        <use href="#headFrag"/>
+        <line x1="100" y1="71.6" x2="123.2" y2="99.2" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+    </g></g>
+    <text x="100" y="244" text-anchor="middle" fill="#e6ecf7" font-size="15" font-weight="700">Type III</text>
+    <text x="100" y="261" text-anchor="middle" fill="#e6ecf7" font-size="12">Complete, partly displaced</text>
+    <text x="100" y="276" text-anchor="middle" fill="#8b98b3" font-size="11">Head tilted into varus, still in contact</text>
+  </g>
+
+  <!-- Type IV -->
+  <g transform="translate(215,338)">
+    <g clip-path="url(#panel)"><g transform="translate(0,22)">
+      <use href="#acetabulum"/>
+      <g transform="translate(-22,-14)">
+        <use href="#distalFrag"/>
+        <line x1="100" y1="71.6" x2="123.2" y2="99.2" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+      <use href="#headFrag"/>
+      <line x1="100" y1="71.6" x2="123.2" y2="99.2" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+    </g></g>
+    <text x="100" y="244" text-anchor="middle" fill="#e6ecf7" font-size="15" font-weight="700">Type IV</text>
+    <text x="100" y="261" text-anchor="middle" fill="#e6ecf7" font-size="12">Complete, fully displaced</text>
+    <text x="100" y="276" text-anchor="middle" fill="#8b98b3" font-size="11">Head realigns with acetabulum</text>
+  </g>
+
+  <!-- Legend -->
+  <line x1="18" y1="642" x2="40" y2="642" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+  <text x="48" y="646" fill="#8b98b3" font-size="11">Compressive trabeculae</text>
+  <line x1="196" y1="642" x2="218" y2="642" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="226" y="646" fill="#8b98b3" font-size="11">Fracture</text>
+  <text x="18" y="664" fill="#8b98b3" font-size="11">Schematic AP view, right hip. Not to scale.</text>
+</svg>

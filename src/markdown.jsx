@@ -1,5 +1,6 @@
 import { memo, useMemo, useState } from "react";
 import { parseBlocks, inlineText } from "./mdparse.js";
+import { figureUrl } from "./figures.js";
 
 const parseCache = new Map();
 
@@ -34,7 +35,7 @@ export function Inline({ tokens, onOpenArticle }) {
           </em>
         );
       case "img":
-        return <img key={i} className="md-img" src={k.src} alt={k.alt} loading="lazy" />;
+        return <img key={i} className="md-img" src={figureUrl(k.src)} alt={k.alt} loading="lazy" />;
       case "link":
         if (k.internal && onOpenArticle) {
           return (
