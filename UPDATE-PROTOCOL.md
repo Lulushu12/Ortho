@@ -9,6 +9,7 @@ from them live in `src/content/classifications/` and `.../techniques/` — those
 directories also contain the user's own hand-written articles, so edit only files that clearly
 derive from a monograph (they end with a "*Full context: … in the Diagnoses section.*" line).
 The checklists and notes categories are the user's own and are NEVER touched by this protocol.
+The anatomy category (the Hip Anatomy Atlas and Image credits) is reference anatomy, not evidence, and is also never touched.
 
 ## Procedure
 

@@ -328,12 +328,38 @@
 .md-content strong {
   color: var(--text);
 }
+.md-fig {
+  display: block;
+  position: relative;
+  margin: 8px 0;
+}
 .md-img {
   display: block;
   max-width: 100%;
   height: auto;
   border-radius: 8px;
-  margin: 8px 0;
+}
+/* Black-on-white plates (Gray's): a light card, not an inverted image */
+.md-fig-light {
+  background: #f4f1ea;
+  border-radius: 8px;
+  padding: 10px 10px 22px;
+}
+.md-fig-light .md-img {
+  margin: 0 auto;
+  border-radius: 2px;
+}
+.md-credit {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  font-size: 10px;
+  line-height: 1.4;
+  color: rgba(230, 236, 247, 0.55);
+  pointer-events: none;
+}
+.md-fig-light .md-credit {
+  color: rgba(20, 24, 33, 0.55);
 }
 
 .md-section h2.sec-head {

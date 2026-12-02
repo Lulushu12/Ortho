@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 760" width="460" height="760" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Trabecular architecture of the proximal femur</title>
+  <desc>Schematic AP view of a right proximal femur showing five trabecular groups. Primary compressive: from the medial calcar up to the weight-bearing dome of the head. Secondary compressive: from the medial cortex near the lesser trochanter fanning up towards the greater trochanter. Primary tensile: arching from the lateral cortex below the greater trochanter over the superior neck into the inferior head. Secondary tensile: from the lateral cortex lower down, arching up and ending in the middle of the neck. Greater trochanteric group: slender lines inside the greater trochanter. Ward's triangle is the sparse area in the neck between the primary compressive, secondary compressive and primary tensile groups.</desc>
+  <!-- Same local femur geometry as garden-classification.svg, drawn at 2.2x. -->
+  <defs>
+    <path id="femur" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <clipPath id="cFemur"><use href="#femur"/></clipPath>
+    <style>
+      .t { fill: none; stroke-width: 1.8; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .pc { stroke: #60a5fa; }
+      .sc { stroke: #38bdf8; stroke-opacity: 0.75; }
+      .pt { stroke: #f59e0b; }
+      .st { stroke: #fbbf24; stroke-opacity: 0.7; }
+      .gt { stroke: #a78bfa; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="760" rx="10" fill="#131c2e"/>
+
+  <g transform="translate(-6,-50) scale(2.2)">
+    <use href="#femur" fill="#26344f"/>
+    <g clip-path="url(#cFemur)">
+      <!-- Ward's triangle (drawn first, under the lines) -->
+      <path d="M80,99 L101,97 L88,130 Z" fill="#e6ecf7" fill-opacity="0.10" stroke="#e6ecf7" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3 3" style="vector-effect:non-scaling-stroke"/>
+
+      <!-- Primary compressive: calcar to the weight-bearing dome -->
+      <path class="t pc" d="M90,138 Q104,92 116,44"/>
+      <path class="t pc" d="M93,129 Q108,88 124,41"/>
+      <path class="t pc" d="M97,123 Q113,86 132,41"/>
+      <path class="t pc" d="M102,118 Q119,84 140,44"/>
+      <path class="t pc" d="M108,113 Q125,84 148,50"/>
+
+      <!-- Secondary compressive: medial cortex near the lesser trochanter, fanning to the greater trochanter -->
+      <path class="t sc" d="M80,178 Q84,130 62,96"/>
+      <path class="t sc" d="M83,166 Q84,124 70,94"/>
+      <path class="t sc" d="M88,156 Q86,120 76,98"/>
+
+      <!-- Primary tensile: lateral cortex, arching over the superior neck into the inferior head -->
+      <path class="t pt" d="M41,114 Q86,58 150,86"/>
+      <path class="t pt" d="M42,122 Q88,66 146,91"/>
+      <path class="t pt" d="M43,130 Q90,74 141,95"/>
+
+      <!-- Secondary tensile: lower lateral cortex, ending mid-neck -->
+      <path class="t st" d="M44,142 Q60,104 78,99"/>
+      <path class="t st" d="M45,152 Q60,114 76,107"/>
+
+      <!-- Greater trochanteric group -->
+      <path class="t gt" d="M41,106 Q46,90 54,78"/>
+      <path class="t gt" d="M47,108 Q52,92 60,80"/>
+      <path class="t gt" d="M53,108 Q58,94 66,84"/>
+    </g>
+    <use href="#femur" fill="none" stroke="#9fb0cf" stroke-width="1.4" style="vector-effect:non-scaling-stroke"/>
+
+    <!-- Ward's triangle label -->
+    <path d="M88,112 L60,152" stroke="#e6ecf7" stroke-opacity="0.6" stroke-width="1" style="vector-effect:non-scaling-stroke"/>
+    <text x="58" y="158" fill="#e6ecf7" font-size="6" text-anchor="end">Ward's</text>
+    <text x="58" y="165" fill="#e6ecf7" font-size="6" text-anchor="end">triangle</text>
+  </g>
+
+  <!-- Key -->
+  <g transform="translate(18,420)">
+    <line x1="0" y1="0" x2="24" y2="0" class="t pc"/>
+    <text class="key" x="34" y="5">Primary compressive: calcar to the</text>
+    <text class="key" x="34" y="21">weight-bearing dome. Last to be lost.</text>
+
+    <line x1="0" y1="44" x2="24" y2="44" class="t sc"/>
+    <text class="key" x="34" y="49">Secondary compressive: medial cortex near</text>
+    <text class="key" x="34" y="65">the lesser trochanter, fanning laterally</text>
+
+    <line x1="0" y1="88" x2="24" y2="88" class="t pt"/>
+    <text class="key" x="34" y="93">Primary tensile: lateral cortex, arching over</text>
+    <text class="key" x="34" y="109">the superior neck into the inferior head</text>
+
+    <line x1="0" y1="132" x2="24" y2="132" class="t st"/>
+    <text class="key" x="34" y="137">Secondary tensile: lower lateral cortex,</text>
+    <text class="key" x="34" y="153">ending in the middle of the neck</text>
+
+    <line x1="0" y1="176" x2="24" y2="176" class="t gt"/>
+    <text class="key" x="34" y="181">Greater trochanteric group</text>
+
+    <path d="M0,200 L24,200 L12,212 Z" fill="#e6ecf7" fill-opacity="0.10" stroke="#e6ecf7" stroke-opacity="0.5" stroke-dasharray="3 3"/>
+    <text class="key" x="34" y="207">Ward's triangle: sparse zone between the</text>
+    <text class="key" x="34" y="223">primary compressive, secondary compressive</text>
+    <text class="key" x="34" y="239">and primary tensile groups</text>
+
+    <text class="key2" x="0" y="276">Schematic AP view, right hip. Not to scale.</text>
+  </g>
+</svg>

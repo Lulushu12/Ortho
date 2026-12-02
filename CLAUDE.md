@@ -21,6 +21,13 @@ user writes in the app, which live only on the device (localStorage
   `src/figures.js` (so they are precached and work in the APK). They are
   schematic, drawn for the dark theme, and each one is reviewed by the user
   for anatomy before it ships.
+- Images not drawn for the app (Gray's plates, PNG/JPG) also live in
+  `src/figures/`, show on a light card with a credit drawn over the corner by
+  the app (the file is never edited), and need an entry in
+  `src/figures/credits.json` plus a row on `anatomy/image-credits.md`.
+  `npm test` checks both.
+- `src/content/anatomy/` is the Hip Anatomy Atlas (phase 1: blood supply,
+  trabeculae, linking to Garden). The sweep skips it.
 - `src/content/notes/how-to-add-content.md` documents the content format for
   the user; keep it in step with the renderer.
 

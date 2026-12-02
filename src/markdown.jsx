@@ -1,6 +1,6 @@
 import { memo, useMemo, useState } from "react";
 import { parseBlocks, inlineText } from "./mdparse.js";
-import { figureUrl } from "./figures.js";
+import { figureInfo } from "./figures.js";
 import { ZoomImg } from "./Lightbox.jsx";
 
 const parseCache = new Map();
@@ -36,7 +36,7 @@ export function Inline({ tokens, onOpenArticle }) {
           </em>
         );
       case "img":
-        return <ZoomImg key={i} src={figureUrl(k.src)} alt={k.alt} />;
+        return <ZoomImg key={i} {...figureInfo(k.src)} alt={k.alt} />;
       case "link":
         if (k.internal && onOpenArticle) {
           return (

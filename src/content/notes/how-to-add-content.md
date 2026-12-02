@@ -116,6 +116,11 @@ figure opens it full screen, where it can be pinched or double-tapped to zoom. O
 the web won't load without a connection. Articles written in the app can't
 add their own image files.
 
+Images that weren't drawn for the app (for example Gray's Anatomy plates,
+PNG or JPG) also go in `src/figures/`. They show on a light card with a
+small credit in the corner, and each one needs an entry in
+`src/figures/credits.json` and a row on the Image credits page in Anatomy.
+
 ## What NOT to do
 
 Don't rely on any Markdown feature not listed above (no nested

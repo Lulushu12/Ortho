@@ -1,0 +1,27 @@
+---
+title: Hip Anatomy Atlas
+tags: Anatomy, Pelvis & Hip, hip, proximal femur, atlas, recap
+specialty: Anatomy
+region: Pelvis & Hip
+updated: 2026-12-02
+---
+
+## How to use this atlas
+
+A recap of hip anatomy for orthopaedic practice, built around what matters in the operating room and when reading a radiograph. Read the sections in order: the Garden classification only makes sense once you know where the head gets its blood and how its trabeculae are arranged.
+
+Diagrams are schematic and drawn for this app. Plates from Gray's Anatomy (1918) sit alongside them for the real-world look. Tap any image to open it full screen and zoom.
+
+## Sections
+
+1. [Femoral head blood supply](anatomy/hip-femoral-head-blood-supply): why displaced intracapsular fractures go on to AVN.
+2. [Trabecular architecture](anatomy/hip-trabecular-architecture): the lines you read on an AP hip, and Ward's triangle.
+3. [Garden classification](classifications/garden-classification-femoral-neck): putting both together on a femoral neck fracture.
+
+## Coming later
+
+Osteology and proximal femoral angles, capsule and ligaments, nerves around the hip, and the surgical approaches (Smith-Petersen, Watson-Jones, Hardinge, posterior, Ludloff) with their intervals and structures at risk.
+
+## Image credits
+
+Sources for every image not drawn for this app are on the [Image credits](anatomy/image-credits) page.

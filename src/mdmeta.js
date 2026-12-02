@@ -4,6 +4,7 @@ export const CATEGORY_LABELS = {
   checklists: "Checklists",
   notes: "Notes",
   diagnoses: "Diagnoses",
+  anatomy: "Anatomy",
 };
 
 export const TRAILER_RE = /\*Full context: "([^"]+)" in the Diagnoses section\.\*/;

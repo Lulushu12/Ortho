@@ -9,13 +9,17 @@ const TAP_SLOP = 8;
 // An article image that opens full screen on tap, with pinch, drag,
 // double-tap and mouse-wheel zoom. Back (Android or browser), Escape and the
 // close button all close it.
-export function ZoomImg({ src, alt }) {
+// Raster images (Gray's plates and the like: black line work on white) sit on
+// a light card instead of being inverted, which would ruin coloured vessels.
+// A credit, when there is one, is drawn by the app over the corner; the image
+// file itself is never edited.
+export function ZoomImg({ url, alt, credit = null, raster = false }) {
   const [open, setOpen] = useState(false);
   return (
-    <>
+    <span className={"md-fig" + (raster ? " md-fig-light" : "")}>
       <img
         className="md-img md-zoomable"
-        src={src}
+        src={url}
         alt={alt}
         loading="lazy"
         role="button"
@@ -28,14 +32,19 @@ export function ZoomImg({ src, alt }) {
           }
         }}
       />
-      {open && createPortal(<Lightbox src={src} alt={alt} onClose={() => setOpen(false)} />, document.body)}
-    </>
+      {credit && <span className="md-credit">{credit}</span>}
+      {open &&
+        createPortal(
+          <Lightbox src={url} alt={alt} credit={credit} raster={raster} onClose={() => setOpen(false)} />,
+          document.body
+        )}
+    </span>
   );
 }
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-function Lightbox({ src, alt, onClose }) {
+function Lightbox({ src, alt, credit, raster, onClose }) {
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
   useBackGuard(true, () => closeRef.current());
@@ -187,13 +196,17 @@ function Lightbox({ src, alt, onClose }) {
           src={src}
           alt={alt}
           draggable={false}
+          className={raster ? "lightbox-raster" : undefined}
           style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.s})` }}
         />
       </div>
       <button className="lightbox-close" type="button" aria-label="Close" onClick={() => closeRef.current()}>
         ✕
       </button>
-      {view.s === 1 && <div className="lightbox-hint">Pinch or double-tap to zoom</div>}
+      <div className="lightbox-hint">
+        {credit && <div>{credit}</div>}
+        {view.s === 1 && <div>Pinch or double-tap to zoom</div>}
+      </div>
     </div>
   );
 }

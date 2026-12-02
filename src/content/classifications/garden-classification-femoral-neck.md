@@ -10,6 +10,8 @@ updated: 2026-08-15
 
 The Garden classification grades femoral neck fractures by degree of displacement on the AP radiograph, from incomplete/valgus-impacted (Type I) through fully displaced (Type IV). Because displaced intracapsular fractures tear the retinacular vessels supplying the femoral head via the medial femoral circumflex artery, Garden grade is the primary driver of avascular necrosis (AVN) risk and therefore of the fixation-versus-arthroplasty decision.
 
+Anatomy background: [femoral head blood supply](anatomy/hip-femoral-head-blood-supply) and [trabecular architecture](anatomy/hip-trabecular-architecture), from the [Hip Anatomy Atlas](anatomy/hip-atlas).
+
 ## Types
 
 ![Garden types I to IV on a schematic AP view of the right hip: I incomplete and valgus impacted, II complete and undisplaced, III complete with the head tilted into varus but still in contact, IV complete and fully displaced with the head back in line with the acetabulum](figures/garden-classification.svg)
