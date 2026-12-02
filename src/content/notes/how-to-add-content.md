@@ -110,7 +110,8 @@ picture shows (it is also what search finds):
 
 `![Garden types I to IV on a schematic AP view](figures/garden-classification.svg)`
 
-An italic line straight after it works as a caption. Only files in
+An italic line straight after it works as a caption. In the app, tapping a
+figure opens it full screen, where it can be pinched or double-tapped to zoom. Only files in
 `src/figures/` work offline and in the Android app; a link to an image on
 the web won't load without a connection. Articles written in the app can't
 add their own image files.
