@@ -16,4 +16,6 @@ Henry Gray, *Anatomy of the Human Body*, 20th edition, revised by Warren H. Lewi
 
 | Figure | Used in | Source |
 | --- | --- | --- |
+| 247: frontal section of the upper femur (photograph) | Trabecular architecture | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray247.png) |
+| 248: lines of stress in the upper femur | Trabecular architecture | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray248.png) |
 | 548: arteries of the thigh | Femoral head blood supply | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray548.png) |

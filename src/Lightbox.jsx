@@ -13,10 +13,10 @@ const TAP_SLOP = 8;
 // a light card instead of being inverted, which would ruin coloured vessels.
 // A credit, when there is one, is drawn by the app over the corner; the image
 // file itself is never edited.
-export function ZoomImg({ url, alt, credit = null, raster = false }) {
+export function ZoomImg({ url, alt, credit = null, light = false }) {
   const [open, setOpen] = useState(false);
   return (
-    <span className={"md-fig" + (raster ? " md-fig-light" : "")}>
+    <span className={"md-fig" + (light ? " md-fig-light" : "")}>
       <img
         className="md-img md-zoomable"
         src={url}
@@ -35,7 +35,7 @@ export function ZoomImg({ url, alt, credit = null, raster = false }) {
       {credit && <span className="md-credit">{credit}</span>}
       {open &&
         createPortal(
-          <Lightbox src={url} alt={alt} credit={credit} raster={raster} onClose={() => setOpen(false)} />,
+          <Lightbox src={url} alt={alt} credit={credit} onClose={() => setOpen(false)} />,
           document.body
         )}
     </span>
@@ -44,7 +44,7 @@ export function ZoomImg({ url, alt, credit = null, raster = false }) {
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-function Lightbox({ src, alt, credit, raster, onClose }) {
+function Lightbox({ src, alt, credit, onClose }) {
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
   useBackGuard(true, () => closeRef.current());
@@ -196,7 +196,6 @@ function Lightbox({ src, alt, credit, raster, onClose }) {
           src={src}
           alt={alt}
           draggable={false}
-          className={raster ? "lightbox-raster" : undefined}
           style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.s})` }}
         />
       </div>

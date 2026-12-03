@@ -5,7 +5,8 @@
 // "./") resolves them too. Unknown paths pass through unchanged.
 //
 // Images not drawn for this app (PNG/JPG, e.g. Gray's plates) need an entry
-// in figures/credits.json; `npm test` fails without one.
+// in figures/credits.json; `npm test` fails without one. They show on a light
+// card unless their entry says "background": "dark" (e.g. a photograph).
 import CREDITS from "./figures/credits.json";
 
 const FIGURES = import.meta.glob("./figures/*.{svg,png,jpg}", { query: "?url", import: "default", eager: true });
@@ -13,6 +14,7 @@ const FIGURES = import.meta.glob("./figures/*.{svg,png,jpg}", { query: "?url", i
 export function figureInfo(src) {
   const name = src.replace(/^\.?\//, "").replace(/^figures\//, "");
   const url = FIGURES["./figures/" + name];
-  if (!url) return { url: src, credit: null, raster: /\.(png|jpe?g)$/i.test(src) };
-  return { url, credit: CREDITS[name]?.short || null, raster: !name.endsWith(".svg") };
+  if (!url) return { url: src, credit: null, light: /\.(png|jpe?g)$/i.test(src) };
+  const c = CREDITS[name];
+  return { url, credit: c?.short || null, light: !name.endsWith(".svg") && c?.background !== "dark" };
 }

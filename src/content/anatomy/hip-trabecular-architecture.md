@@ -26,6 +26,16 @@ The cancellous bone of the proximal femur is laid down along the lines of the lo
 
 The sparse area in the neck bounded by the primary compressive, secondary compressive and primary tensile groups. It is the weakest part of the neck and becomes more obvious as bone is lost.
 
+## Gray's Anatomy plates
+
+![Gray's Anatomy (1918) figure 247, a photograph of a frontal section through the upper femur showing the trabecular pattern of the head, neck and greater trochanter](figures/gray247.png)
+
+*A real section of the upper femur. Compare it with the diagram above: the dense column rising from the calcar into the head, the arches over the neck, and the sparse zone in the neck.*
+
+![Gray's Anatomy (1918) figure 248, a diagram of the computed lines of stress in the upper femur under load](figures/gray248.png)
+
+*Computed lines of stress under load. The numbers are Gray's own labels for his text, not the trabecular groups named above. The two families of curves crossing at right angles roughly match the compressive and tensile systems, which is the point Wolff made.*
+
 ## Pearls
 
 - **Singh index:** grades osteoporosis on the AP hip by the order in which the groups disappear. The secondary groups go first, then the primary tensile, and the primary compressive is the last to be lost.
