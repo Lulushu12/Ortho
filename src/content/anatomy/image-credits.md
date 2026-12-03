@@ -8,7 +8,7 @@ updated: 2026-12-02
 
 ## Diagrams drawn for this app
 
-All SVG diagrams (Garden classification, femoral angles, femoral head blood supply, trabecular architecture) were drawn for Ortho. They are schematic and not to scale.
+All SVG diagrams (Garden classification, femoral angles, capsule and ligaments, femoral head blood supply, trabecular architecture) were drawn for Ortho. They are schematic and not to scale.
 
 ## Gray's Anatomy (1918)
 

@@ -15,13 +15,14 @@ Diagrams are schematic and drawn for this app. Plates from Gray's Anatomy (1918)
 ## Sections
 
 1. [Osteology and angles](anatomy/hip-osteology-angles): the landmarks, and neck-shaft angle, offset and anteversion.
-2. [Femoral head blood supply](anatomy/hip-femoral-head-blood-supply): why displaced intracapsular fractures go on to AVN.
-3. [Trabecular architecture](anatomy/hip-trabecular-architecture): the lines you read on an AP hip, and Ward's triangle.
-4. [Garden classification](classifications/garden-classification-femoral-neck): putting both together on a femoral neck fracture.
+2. [Capsule and ligaments](anatomy/hip-capsule-ligaments): what holds the head in, and which positions are safe.
+3. [Femoral head blood supply](anatomy/hip-femoral-head-blood-supply): why displaced intracapsular fractures go on to AVN.
+4. [Trabecular architecture](anatomy/hip-trabecular-architecture): the lines you read on an AP hip, and Ward's triangle.
+5. [Garden classification](classifications/garden-classification-femoral-neck): putting both together on a femoral neck fracture.
 
 ## Coming later
 
-Capsule and ligaments, nerves around the hip, and the surgical approaches (Smith-Petersen, Watson-Jones, Hardinge, posterior, Ludloff) with their intervals and structures at risk.
+Nerves around the hip, and the surgical approaches (Smith-Petersen, Watson-Jones, Hardinge, posterior, Ludloff) with their intervals and structures at risk.
 
 ## Image credits
 

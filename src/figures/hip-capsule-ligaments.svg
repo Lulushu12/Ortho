@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1010" width="460" height="1010" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Hip capsule and ligaments</title>
+  <desc>Two schematic views of a right hip. A, front: the iliofemoral ligament runs as an inverted Y from the anterior inferior iliac spine to the intertrochanteric line, and the pubofemoral ligament from the superior pubic ramus to the inferior neck. B, back: the ischiofemoral ligament spirals from the ischium up and laterally to the base of the greater trochanter, the zona orbicularis encircles the neck, and the capsule attaches partway along the posterior neck, leaving its lateral part outside the joint.</desc>
+  <!--
+    Same local femur as the other hip figures (head centre (130,70), r 28,
+    medial to the right in the front view). The back view is the same
+    drawing mirrored, so medial is on the left there.
+  -->
+  <defs>
+    <path id="femur" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <path id="pelvis" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C104,56 108,50 108,44 C106,38 102,36 98,36 C88,20 74,-4 58,-30 Z"/>
+    <path id="pelvisB" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C99,52 96,42 92,30 C84,12 72,-8 58,-30 Z"/>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .pel { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .lig { fill: none; stroke-linecap: round; stroke-opacity: 0.85; }
+      .ilf { stroke: #60a5fa; }
+      .pbf { stroke: #34d399; }
+      .isf { stroke: #f59e0b; }
+      .zo { fill: none; stroke: #a78bfa; stroke-width: 2.4; vector-effect: non-scaling-stroke; }
+      .cap { fill: none; stroke: #e6ecf7; stroke-width: 1.4; stroke-dasharray: 2 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 6px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="1010" rx="10" fill="#131c2e"/>
+  <clipPath id="clipA"><rect x="0" y="40" width="460" height="372"/></clipPath>
+  <clipPath id="clipB"><rect x="0" y="450" width="460" height="352"/></clipPath>
+
+  <!-- A: front -->
+  <text class="head" x="18" y="28">A  From the front</text>
+  <g clip-path="url(#clipA)"><g transform="translate(-6,38) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <path d="M100.06,61.98 A31,31 0 1 1 158.1,83.1" fill="none" stroke="#4a5d82" stroke-width="2" style="vector-effect:non-scaling-stroke"/>
+    <ellipse cx="184" cy="124" rx="11" ry="17" fill="#131c2e" stroke="#4a5d82" stroke-width="1" style="vector-effect:non-scaling-stroke"/>
+    <use href="#femur" class="bone"/>
+    <!-- capsule margin on the femur: intertrochanteric line -->
+    <path class="cap" d="M73,90 C82,104 90,118 99,127"/>
+    <!-- iliofemoral (inverted Y): AIIS to the intertrochanteric line -->
+    <path d="M101,43 L71,92 L84,101 L100,74 L92,126 L105,122 L114,49 Z" fill="#60a5fa" fill-opacity="0.55" stroke="#60a5fa" stroke-width="1.4" stroke-linejoin="round" style="vector-effect:non-scaling-stroke"/>
+    <!-- pubofemoral: superior pubic ramus to the inferior neck -->
+    <path class="lig pbf" d="M178,82 C150,96 128,110 104,124" style="stroke-width:7"/>
+    <g class="num">
+      <g transform="translate(116,30)"><circle r="5"/><text>1</text></g>
+      <g transform="translate(160,108)"><circle r="5"/><text>2</text></g>
+      <g transform="translate(64,104)"><circle r="5"/><text>5</text></g>
+    </g>
+  </g></g>
+
+  <!-- B: back (mirrored) -->
+  <text class="head" x="18" y="438">B  From behind</text>
+  <g clip-path="url(#clipB)"><g transform="translate(466,448) scale(-1.75,1.75)">
+    <use href="#pelvisB" class="pel"/>
+    <path d="M100.06,61.98 A31,31 0 1 1 158.1,83.1" fill="none" stroke="#4a5d82" stroke-width="2" style="vector-effect:non-scaling-stroke"/>
+    <use href="#femur" class="bone"/>
+    <!-- posterior capsule margin: partway along the neck, short of the crest -->
+    <ellipse class="cap" cx="99.4" cy="95.6" rx="19" ry="5" transform="rotate(50 99.4 95.6)"/>
+    <!-- zona orbicularis -->
+    <ellipse class="zo" cx="112" cy="85" rx="17" ry="4.5" transform="rotate(50 112 85)"/>
+    <!-- ischiofemoral: ischium, spiralling up and laterally to the base of the greater trochanter -->
+    <path class="lig isf" d="M140,112 C120,104 100,90 72,86" style="stroke-width:9"/>
+    <g class="num">
+      <g transform="translate(150,124) scale(-1,1)"><circle r="5"/><text>3</text></g>
+      <g transform="translate(92,64) scale(-1,1)"><circle r="5"/><text>4</text></g>
+      <g transform="translate(84,114) scale(-1,1)"><circle r="5"/><text>5</text></g>
+    </g>
+  </g></g>
+
+  <!-- Key -->
+  <g transform="translate(18,812)">
+    <g class="num"><g transform="translate(9,0) scale(2)"><circle r="5"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Iliofemoral (Y) ligament: strongest, limits extension</text>
+    <g class="num"><g transform="translate(9,28) scale(2)"><circle r="5"/><text>2</text></g></g>
+    <text class="key" x="28" y="33">Pubofemoral ligament: limits abduction</text>
+    <g class="num"><g transform="translate(9,56) scale(2)"><circle r="5"/><text>3</text></g></g>
+    <text class="key" x="28" y="61">Ischiofemoral ligament: limits internal rotation</text>
+    <g class="num"><g transform="translate(9,84) scale(2)"><circle r="5"/><text>4</text></g></g>
+    <text class="key" x="28" y="89">Zona orbicularis: circular fibres around the neck</text>
+    <g class="num"><g transform="translate(9,112) scale(2)"><circle r="5"/><text>5</text></g></g>
+    <text class="key" x="28" y="117">Capsule attachment: intertrochanteric line in front,</text>
+    <text class="key" x="28" y="133">partway along the neck behind</text>
+    <text class="key2" x="0" y="172">Schematic, right hip. Ligaments drawn on top of the capsule.</text>
+  </g>
+</svg>
