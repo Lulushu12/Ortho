@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 885" width="460" height="885" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Blood supply of the femoral head</title>
+  <desc>Schematic AP view of a right proximal femur. The medial femoral circumflex artery runs behind the neck to its posterosuperior base, where the superior retinacular vessels arise and climb the neck under the synovium to enter the head. The lateral femoral circumflex artery contributes anteriorly. Both feed an extracapsular ring at the base of the neck. A subsynovial ring lies at the head-neck junction. The artery of the ligamentum teres is a minor supply. A subcapital fracture plane crosses the retinacular vessels.</desc>
+  <!--
+    Same local geometry as garden-classification.svg (head centre (130,70),
+    r 28, neck axis 40 deg below horizontal), drawn at 2.2x. A point t along
+    the neck axis and s across it (s negative = superior) is
+    (130 - 0.766t + 0.643s, 70 + 0.643t + 0.766s).
+  -->
+  <defs>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; }
+      .art { fill: none; stroke: #fb7185; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+      .art-thin { fill: none; stroke: #fb7185; stroke-width: 1.8; stroke-linecap: round; }
+      .post { stroke-dasharray: 5 4; }
+      .ring { fill: none; stroke: #fb7185; stroke-width: 2.2; }
+      .capsule { fill: none; stroke: #8b98b3; stroke-width: 1.4; stroke-dasharray: 2 4; stroke-linecap: round; }
+      .fx { stroke: #f59e0b; stroke-width: 2; stroke-dasharray: 7 4; }
+      .ns { vector-effect: non-scaling-stroke; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 6px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="885" rx="10" fill="#131c2e"/>
+
+  <g transform="translate(-6,-18) scale(2.2)">
+    <!-- Acetabulum -->
+    <path class="ns" d="M100.06,61.98 A31,31 0 1 1 158.1,83.1" fill="none" stroke="#4a5d82" stroke-width="2"/>
+
+    <!-- Femur, intact -->
+    <path class="bone ns" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+
+    <!-- Ligamentum teres -->
+    <path d="M156.3,79.6 L162,92" stroke="#4a5d82" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Capsule -->
+    <path class="capsule ns" d="M100,61 C90,68 80,79 72,89"/>
+    <path class="capsule ns" d="M99,127 C122,124 148,110 159,90"/>
+
+    <!-- Extracapsular ring at the base of the neck -->
+    <ellipse class="ring ns" cx="87.9" cy="105.4" rx="23" ry="6" transform="rotate(50 87.9 105.4)"/>
+    <!-- Subsynovial ring at the head-neck junction -->
+    <ellipse class="ring ns" cx="113.9" cy="83.5" rx="18.5" ry="4" transform="rotate(50 113.9 83.5)" stroke-width="1.6"/>
+
+    <!-- Superior (lateral epiphyseal) retinacular vessels -->
+    <path class="art ns" d="M78.3,93.9 L104.3,72 Q110,64 117,57"/>
+    <path class="art ns" d="M81.5,97.7 L107.5,75.8 Q114,68 122,62"/>
+    <!-- Inferior retinacular vessel -->
+    <path class="art-thin ns" d="M96.3,115.4 L122.3,93.5 Q127,90 132,86"/>
+
+    <!-- Profunda femoris -->
+    <path class="art ns" d="M104,206 C103,190 101,178 100,164"/>
+    <!-- MFCA: medial, then behind the neck (dashed) to its posterosuperior base -->
+    <path class="art ns" d="M100.5,168 C106,160 114,154 118,148"/>
+    <path class="art post ns" d="M118,148 C120,132 76,138 62,116 C56,106 64,94 73.5,88.5"/>
+    <!-- LFCA: lateral, in front of the femur, ascending branch to the ring -->
+    <path class="art ns" d="M101,180 C82,184 54,182 34,172"/>
+    <path class="art-thin ns" d="M60,182 C62,160 84,142 98,124"/>
+    <!-- Artery of the ligamentum teres -->
+    <path class="art-thin ns" d="M184,118 C176,110 168,102 162,92 L156.3,79.6 L148,76"/>
+
+    <!-- Subcapital fracture plane -->
+    <line class="fx ns" x1="91.6" y1="70.9" x2="122.5" y2="107.7"/>
+
+    <!-- Callouts -->
+    <g class="num">
+      <g transform="translate(110,196)"><circle r="5"/><text>1</text></g>
+      <g transform="translate(53,120)"><circle r="5"/><text>2</text></g>
+      <g transform="translate(30,180)"><circle r="5"/><text>3</text></g>
+      <g transform="translate(110,131)"><circle r="5"/><text>4</text></g>
+      <g transform="translate(80,77)"><circle r="5"/><text>5</text></g>
+      <g transform="translate(126,108)"><circle r="5"/><text>6</text></g>
+      <g transform="translate(97,60)"><circle r="5"/><text>7</text></g>
+      <g transform="translate(184,104)"><circle r="5"/><text>8</text></g>
+      <g transform="translate(152,112)"><circle r="5"/><text>9</text></g>
+    </g>
+  </g>
+
+  <!-- Key -->
+  <g transform="translate(18,478)">
+    <g class="num"><g transform="translate(9,0) scale(2)"><circle r="5"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Profunda femoris</text>
+
+    <g class="num"><g transform="translate(9,30) scale(2)"><circle r="5"/><text>2</text></g></g>
+    <text class="key" x="28" y="35">Medial femoral circumflex artery (MFCA): the</text>
+    <text class="key" x="28" y="51">dominant supply. Deep branch runs behind the neck.</text>
+
+    <g class="num"><g transform="translate(9,76) scale(2)"><circle r="5"/><text>3</text></g></g>
+    <text class="key" x="28" y="81">Lateral femoral circumflex artery (LFCA):</text>
+    <text class="key" x="28" y="97">ascending branch, anterior contribution</text>
+
+    <g class="num"><g transform="translate(9,122) scale(2)"><circle r="5"/><text>4</text></g></g>
+    <text class="key" x="28" y="127">Extracapsular arterial ring, base of the neck</text>
+
+    <g class="num"><g transform="translate(9,152) scale(2)"><circle r="5"/><text>5</text></g></g>
+    <text class="key" x="28" y="157">Superior retinacular (lateral epiphyseal) vessels,</text>
+    <text class="key" x="28" y="173">from the MFCA: supply most of the head</text>
+
+    <g class="num"><g transform="translate(9,198) scale(2)"><circle r="5"/><text>6</text></g></g>
+    <text class="key" x="28" y="203">Inferior retinacular vessels (Weitbrecht)</text>
+
+    <g class="num"><g transform="translate(9,228) scale(2)"><circle r="5"/><text>7</text></g></g>
+    <text class="key" x="28" y="233">Subsynovial ring at the head-neck junction</text>
+
+    <g class="num"><g transform="translate(9,258) scale(2)"><circle r="5"/><text>8</text></g></g>
+    <text class="key" x="28" y="263">Artery of the ligamentum teres (obturator):</text>
+    <text class="key" x="28" y="279">minor in adults</text>
+
+    <g class="num"><g transform="translate(9,304) scale(2)"><circle r="5"/><text>9</text></g></g>
+    <text class="key" x="28" y="309">Hip capsule</text>
+
+    <line x1="0" y1="338" x2="22" y2="338" class="art post"/>
+    <text class="key2" x="28" y="342">Dashed vessel: runs behind the bone</text>
+    <line x1="0" y1="360" x2="22" y2="360" class="fx"/>
+    <text class="key2" x="28" y="364">Subcapital fracture plane: tears vessels 5 and 6</text>
+    <text class="key2" x="0" y="392">Schematic AP view, right hip. Not to scale.</text>
+  </g>
+</svg>

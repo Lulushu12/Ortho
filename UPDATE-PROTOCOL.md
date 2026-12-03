@@ -9,6 +9,7 @@ from them live in `src/content/classifications/` and `.../techniques/` — those
 directories also contain the user's own hand-written articles, so edit only files that clearly
 derive from a monograph (they end with a "*Full context: … in the Diagnoses section.*" line).
 The checklists and notes categories are the user's own and are NEVER touched by this protocol.
+The anatomy category (the Hip Anatomy Atlas and Image credits) is reference anatomy, not evidence, and is also never touched.
 
 ## Procedure
 
@@ -41,3 +42,5 @@ The checklists and notes categories are the user's own and are NEVER touched by 
 - Prefer primary sources over news coverage.
 - Note evidence level where meaningful (RCT, meta-analysis, guideline strength).
 - Never delete older evidence bullets — they form a running changelog of practice.
+- Never edit or add diagrams (`src/figures/`, `![...](figures/...)` lines). If new evidence
+  changes what a diagram shows, say so in the PR description for the user to review.

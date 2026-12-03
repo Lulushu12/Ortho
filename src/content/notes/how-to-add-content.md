@@ -102,8 +102,27 @@ Pipe-syntax tables render as a scrollable table:
 | Row 1 value | Row 1 value | Row 1 value |
 | Row 2 value | Row 2 value | Row 2 value |
 
+### Diagram
+
+Diagrams are SVG files in `src/figures/` in the repo, drawn for the app's
+dark background. Put one on its own line, with alt text that says what the
+picture shows (it is also what search finds):
+
+`![Garden types I to IV on a schematic AP view](figures/garden-classification.svg)`
+
+An italic line straight after it works as a caption. In the app, tapping a
+figure opens it full screen, where it can be pinched or double-tapped to zoom. Only files in
+`src/figures/` work offline and in the Android app; a link to an image on
+the web won't load without a connection. Articles written in the app can't
+add their own image files.
+
+Images that weren't drawn for the app (for example Gray's Anatomy plates,
+PNG or JPG) also go in `src/figures/`. They show on a light card with a
+small credit in the corner, and each one needs an entry in
+`src/figures/credits.json` and a row on the Image credits page in Anatomy.
+
 ## What NOT to do
 
-Don't rely on any Markdown feature not listed above (no images, no nested
+Don't rely on any Markdown feature not listed above (no nested
 lists, no HTML) — the renderer is intentionally minimal and hand-written, so
 unsupported syntax will just print literally instead of rendering.
