@@ -21,6 +21,10 @@ The hip is stable mostly because of its bony fit, but the capsule and its three 
 - **Thickness:** thickest anterosuperiorly, where the iliofemoral ligament reinforces it. Thinnest posteroinferiorly.
 - **Zona orbicularis:** deep circular fibres that ring the neck, best seen from behind. They hold the head in like a collar.
 
+![Gray's Anatomy (1918) figure 343, the capsule of the right hip distended, seen from behind, with the zona orbicularis and the intertrochanteric crest labelled](figures/gray343.png)
+
+*The capsule distended, from behind. The zona orbicularis rings the neck, and the capsule stops short of the intertrochanteric crest.*
+
 ## The three capsular ligaments
 
 | Ligament | From | To | Tightens in |
@@ -29,11 +33,23 @@ The hip is stable mostly because of its bony fit, but the capsule and its three 
 | **Pubofemoral** | Superior pubic ramus and iliopubic eminence | Inferior neck, blending with the medial limb of the iliofemoral | Abduction and extension |
 | **Ischiofemoral** | Ischium, behind and below the acetabulum | Spirals up and laterally behind the neck to the base of the greater trochanter | Internal rotation, and adduction in flexion |
 
+![Gray's Anatomy (1918) figure 339, the right hip joint from the front, showing the iliofemoral ligament from the anterior inferior iliac spine to the intertrochanteric line, and the pubofemoral ligament](figures/gray339.png)
+
+*From the front. Gray calls the pubofemoral ligament the "pubocapsular ligament", an older name.*
+
+![Gray's Anatomy (1918) figure 340, the hip joint from behind, showing the horizontal and spiral fibres of the ischiofemoral ligament](figures/gray340.png)
+
+*From behind: the ischiofemoral ligament, with its horizontal and spiral fibres winding up to the greater trochanter.*
+
 ## Inside the joint
 
 - **Labrum:** fibrocartilage around the rim. It deepens the socket and seals the joint fluid, which adds to stability. Continues as the transverse acetabular ligament across the notch.
 - **Ligamentum teres:** from the acetabular notch and transverse ligament to the fovea. A minor stabiliser in extremes of motion, and it carries the small foveal artery.
 - **Transverse acetabular ligament:** bridges the inferior acetabular notch. A reliable landmark for cup position and orientation in THA.
+
+![Gray's Anatomy (1918) figure 342, the hip joint from the front with the capsule largely removed, showing the ligamentum teres and the acetabular labrum](figures/gray342.png)
+
+*The capsule largely removed. Gray calls the labrum the "cotyloid ligament", an older name.*
 
 ## Pearls
 

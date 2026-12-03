@@ -19,6 +19,10 @@ Henry Gray, *Anatomy of the Human Body*, 20th edition, revised by Warren H. Lewi
 | 235: right hip bone, external surface | Osteology and angles | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray235.png) |
 | 243: upper end of the right femur, from behind and above | Osteology and angles | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray243.png) |
 | 244: right femur, anterior surface | Osteology and angles | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray244.png) |
+| 339: right hip joint, from the front | Capsule and ligaments | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray339.png) |
+| 340: hip joint, from behind | Capsule and ligaments | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray340.png) |
+| 342: hip joint, capsule largely removed | Capsule and ligaments | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray342.png) |
+| 343: capsule distended, from behind | Capsule and ligaments | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray343.png) |
 | 247: frontal section of the upper femur (photograph) | Trabecular architecture | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray247.png) |
 | 248: lines of stress in the upper femur | Trabecular architecture | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray248.png) |
 | 548: arteries of the thigh | Femoral head blood supply | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray548.png) |
