@@ -27,7 +27,7 @@ user writes in the app, which live only on the device (localStorage
   `src/figures/credits.json` plus a row on `anatomy/image-credits.md`.
   `npm test` checks both.
 - `src/content/anatomy/` is the Hip Anatomy Atlas (phase 1: blood supply,
-  trabeculae, linking to Garden; phase 2 in progress: osteology and angles,
+  trabeculae, linking to Garden; phase 2: osteology and angles,
   capsule and ligaments, nerves, and the five surgical approaches:
   posterior, anterior, anterolateral, lateral, medial). The sweep skips it.
 - `src/content/notes/how-to-add-content.md` documents the content format for
