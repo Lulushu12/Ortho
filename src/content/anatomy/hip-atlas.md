@@ -27,8 +27,9 @@ Read these after the nerves section: each approach is defined by the plane it us
 
 1. [Posterior approach](anatomy/hip-approach-posterior): the workhorse for arthroplasty, and the sciatic nerve behind the short rotators.
 2. [Anterior (Smith-Petersen) approach](anatomy/hip-approach-anterior): the true internervous plane, and the lateral femoral cutaneous nerve.
-
-Coming later: Watson-Jones (anterolateral), Hardinge (lateral) and Ludloff (medial).
+3. [Anterolateral (Watson-Jones) approach](anatomy/hip-approach-anterolateral): in front of the abductors, and the femoral nerve under the anterior retractor.
+4. [Direct lateral (Hardinge) approach](anatomy/hip-approach-lateral): through the abductors, and the 5 cm limit for the superior gluteal nerve.
+5. [Medial (Ludloff) approach](anatomy/hip-approach-medial): through the adductors to the lesser trochanter, and the medial femoral circumflex artery.
 
 ## Image credits
 

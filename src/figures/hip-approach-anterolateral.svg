@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1290" width="460" height="1290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Anterolateral (Watson-Jones) approach to the hip</title>
+  <desc>Two schematic layers of the anterolateral approach to a right hip, seen from the front with the patient supine. A, superficial: a curved incision from below and behind the anterior superior iliac spine over the greater trochanter and down the femur; the interval is between tensor fasciae latae in front and gluteus medius behind, both supplied by the superior gluteal nerve. B, deep: tensor fasciae latae retracted forward, gluteus medius retracted back with its anterior fibres partly released from the greater trochanter, gluteus minimus beneath, and the anterolateral capsule opened. A retractor over the anterior acetabular rim lies next to the femoral nerve and vessels.</desc>
+  <!-- Same local pelvis and femur as hip-approach-anterior.svg (from the front, medial to the right). -->
+  <defs>
+    <path id="femur" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <path id="pelvis" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C104,56 108,50 108,44 C106,38 102,36 98,36 C88,20 74,-4 58,-30 Z"/>
+    <path id="rim" d="M100.06,61.98 A31,31 0 1 1 158.1,83.1"/>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .pel { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .rimline { fill: none; stroke: #4a5d82; stroke-width: 2; vector-effect: non-scaling-stroke; }
+      .mus { fill: #7c3a2d; fill-opacity: 0.85; stroke: #c2715f; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .musb { fill: #6b4a2a; fill-opacity: 0.85; stroke: #c99a5f; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .musc { fill: #5b3a5e; fill-opacity: 0.85; stroke: #b48ab8; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .cut { fill: none; stroke: #e6ecf7; stroke-width: 1.4; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+      .incision { fill: none; stroke: #f59e0b; stroke-width: 3.2; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .nerve { fill: none; stroke: #facc15; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .art { fill: none; stroke: #fb7185; stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .vein { fill: none; stroke: #60a5fa; stroke-width: 2.4; vector-effect: non-scaling-stroke; }
+      .capsule { fill: #e6ecf7; fill-opacity: 0.12; stroke: #e6ecf7; stroke-opacity: 0.6; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .retr { fill: #cbd5e1; fill-opacity: 0.9; stroke: #f1f5f9; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 6px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .sub { fill: #8b98b3; font-size: 12px; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="1290" rx="10" fill="#131c2e"/>
+  <clipPath id="clipA"><rect x="0" y="52" width="460" height="400"/></clipPath>
+  <clipPath id="clipB"><rect x="0" y="512" width="460" height="400"/></clipPath>
+
+  <!-- A: superficial -->
+  <text class="head" x="18" y="28">A  Superficial</text>
+  <text class="sub" x="18" y="46">From the front, patient supine</text>
+  <g clip-path="url(#clipA)"><g transform="translate(40,118) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <use href="#femur" class="bone"/>
+    <!-- gluteus medius: from the outer ilium to the greater trochanter (posterior and lateral) -->
+    <path class="musc" d="M-20,-30 L36,-30 L52,74 L40,100 L22,96 Z"/>
+    <!-- tensor fasciae latae: ASIS and the front of the crest, in front of gluteus medius -->
+    <path class="musb" d="M40,-30 L66,-16 L58,104 L34,98 Z"/>
+    <!-- the interval between them -->
+    <path class="cut" d="M38,-30 L36,100"/>
+    <circle cx="66" cy="-16" r="2.6" fill="#e6ecf7"/>
+    <!-- incision: from below and behind the ASIS, over the trochanter, down the femur -->
+    <path class="incision" d="M52,-4 Q38,40 40,80 L44,170"/>
+    <g class="num">
+      <g transform="translate(58,30)"><circle r="5"/><text>1</text></g>
+      <g transform="translate(50,60)"><circle r="5"/><text>2</text></g>
+      <g transform="translate(8,40)"><circle r="5"/><text>3</text></g>
+    </g>
+  </g></g>
+  <text x="166" y="96" fill="#e6ecf7" font-size="12" font-weight="700">ASIS</text>
+
+  <!-- B: deep -->
+  <text class="head" x="18" y="488">B  Deep</text>
+  <text class="sub" x="18" y="506">TFL forward, gluteus medius back, capsule opened</text>
+  <g clip-path="url(#clipB)"><g transform="translate(40,578) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <use href="#femur" class="bone"/>
+    <!-- anterolateral capsule, opened -->
+    <path class="capsule" d="M100,52 C116,46 136,52 150,66 L124,112 L98,122 L72,92 Z"/>
+    <path class="cut" d="M110,56 L94,118 M80,90 L130,102"/>
+    <!-- gluteus minimus, deep to medius, its anterior part released -->
+    <path class="musc" d="M28,-10 L60,-6 L64,60 L54,74 L40,70 Z" style="fill-opacity:0.6"/>
+    <!-- gluteus medius, retracted back, anterior fibres released from the trochanter -->
+    <path class="musc" d="M-26,-30 L22,-30 L34,64 L22,98 L4,94 Z"/>
+    <path class="cut" d="M40,72 L54,74"/>
+    <!-- tensor fasciae latae retracted forward and medially -->
+    <path class="musb" d="M92,-30 L116,-30 L112,40 L94,40 Z" style="fill-opacity:0.55"/>
+    <!-- retractor over the anterior acetabular rim -->
+    <path class="retr" d="M118,46 L134,38 L138,44 L124,54 Z"/>
+    <!-- femoral nerve and vessels, medial, close to the retractor tip -->
+    <path class="nerve" style="stroke-width:3" d="M138,-40 C138,0 139,25 140,48 L140,206"/>
+    <path class="art" d="M152,-40 C151,10 152,40 156,90 S160,170 162,206"/>
+    <path class="vein" d="M164,-40 C163,10 164,40 168,90 S172,170 174,206"/>
+    <g class="num">
+      <g transform="translate(6,20)"><circle r="5"/><text>3</text></g>
+      <g transform="translate(46,26)"><circle r="5"/><text>4</text></g>
+      <g transform="translate(112,84)"><circle r="5"/><text>5</text></g>
+      <g transform="translate(122,30)"><circle r="5"/><text>6</text></g>
+      <g transform="translate(182,140)"><circle r="5"/><text>7</text></g>
+    </g>
+  </g></g>
+
+  <!-- Key -->
+  <g transform="translate(18,944)">
+    <g class="num"><g transform="translate(9,0) scale(2)"><circle r="5"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Incision: from below and behind the ASIS,</text>
+    <text class="key" x="28" y="21">over the greater trochanter, down the femur</text>
+    <g class="num"><g transform="translate(9,44) scale(2)"><circle r="5"/><text>2</text></g></g>
+    <text class="key" x="28" y="49">Tensor fasciae latae (superior gluteal nerve)</text>
+    <g class="num"><g transform="translate(9,72) scale(2)"><circle r="5"/><text>3</text></g></g>
+    <text class="key" x="28" y="77">Gluteus medius (superior gluteal nerve)</text>
+    <g class="num"><g transform="translate(9,100) scale(2)"><circle r="5"/><text>4</text></g></g>
+    <text class="key" x="28" y="105">Gluteus minimus, anterior part released</text>
+    <g class="num"><g transform="translate(9,128) scale(2)"><circle r="5"/><text>5</text></g></g>
+    <text class="key" x="28" y="133">Anterolateral capsule, opened</text>
+    <g class="num"><g transform="translate(9,156) scale(2)"><circle r="5"/><text>6</text></g></g>
+    <text class="key" x="28" y="161">Retractor over the anterior rim</text>
+    <g class="num"><g transform="translate(9,184) scale(2)"><circle r="5"/><text>7</text></g></g>
+    <text class="key" x="28" y="189">Femoral nerve, artery and vein: just medial</text>
+    <line x1="0" y1="214" x2="22" y2="214" class="cut"/>
+    <text class="key2" x="28" y="218">Interval, or a cut in muscle or capsule</text>
+    <text class="key2" x="0" y="256">Schematic, right hip. Not to scale.</text>
+  </g>
+</svg>
