@@ -52,9 +52,15 @@ The workhorse approach for hip arthroplasty, hemiarthroplasty and posterior acet
 
 *Obturator externus, which shields the deep branch of the MFCA behind the neck. Leaving it intact during the posterior release protects the femoral head's blood supply.*
 
+## Dislocation: what recent studies show
+
+- **Repair versus no repair:** a 2021 systematic review (31 studies, about 17,000 patients) found dislocation in 3.06% of hips after capsulectomy against 0.65% after capsular repair. Most included studies were retrospective; there were no randomised trials. (Miranda et al., 2021)
+- **Posterior against other approaches:** a 2023 meta-analysis found the most dislocations in the posterior approach group (1.38%). The direct anterior approach had a lower risk, but not significantly so (RR 0.37, 95% CI 0.05 to 2.46). (Koster et al., 2023)
+- **Registry data:** in the Dutch Arthroplasty Register (175,543 primary THAs, 2014 to 2020), the crude 3-year rate of revision for dislocation was 1.0% after the posterolateral approach. This counts dislocations bad enough to need revision, not all dislocations. (Van Dooren et al., 2023)
+- **Reading these together:** dislocation after a repaired posterior approach sits around 1%, close to other approaches. Without repair it is several times higher. The evidence is mostly observational.
+
 ## Pearls
 
-- **Repair matters:** repairing the capsule and short rotators substantially lowers the dislocation rate after THA through this approach.
 - **Dislocation position:** the hip is least stable in flexion, adduction and internal rotation, the same position used to dislocate it in surgery. That is the basis of the usual posterior hip precautions.
 - **Cut close to bone:** detaching the rotators right at their insertion keeps you away from the sciatic nerve and leaves a good cuff for repair.
 - **Mini-posterior and other variants** change the incision length and how much is released, not the anatomy.
@@ -62,6 +68,9 @@ The workhorse approach for hip arthroplasty, hemiarthroplasty and posterior acet
 ## References
 
 - Hoppenfeld S, deBoer P, Buckley R. **Surgical Exposures in Orthopaedics: The Anatomic Approach.** Wolters Kluwer. Chapter on the hip, posterior approach.
+- Miranda, Quaranta, Oliva, Giuliano, Maffulli. **Capsular repair vs capsulectomy in total hip arthroplasty.** Br Med Bull. 2021;139(1):36-47. doi:10.1093/bmb/ldab011
+- Koster M, Luzier AD, Temmerman OPP, Vos SJ, Benner JL. **How do dislocation rates differ between different approaches to total hip arthroplasty? A systematic review and meta-analysis.** J Orthop Trauma Rehabil. 2023;30. doi:10.1177/22104917221147688
+- Van Dooren, Peters, Ettema, Schreurs, Van Steenbergen, Bolder, Zijlstra. **Revision risk by using the direct superior approach (DSA) for total hip arthroplasty compared with postero-lateral approach: early nationwide results from the Dutch Arthroplasty Register (LROI).** Acta Orthop. 2023;94:158-164. doi:10.2340/17453674.2023.11959
 - Gautier E, Ganz K, Krügel N, Gill T, Ganz R. **Anatomy of the medial femoral circumflex artery and its surgical implications.** J Bone Joint Surg Br. 2000;82(5):679-683.
 
 Related: [Hip Anatomy Atlas](anatomy/hip-atlas), [Nerves around the hip](anatomy/hip-nerves), [Capsule and ligaments](anatomy/hip-capsule-ligaments), [Femoral head blood supply](anatomy/hip-femoral-head-blood-supply).

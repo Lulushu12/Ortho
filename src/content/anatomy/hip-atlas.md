@@ -26,8 +26,9 @@ Diagrams are schematic and drawn for this app. Plates from Gray's Anatomy (1918)
 Read these after the nerves section: each approach is defined by the plane it uses and the nerve it puts at risk.
 
 1. [Posterior approach](anatomy/hip-approach-posterior): the workhorse for arthroplasty, and the sciatic nerve behind the short rotators.
+2. [Anterior (Smith-Petersen) approach](anatomy/hip-approach-anterior): the true internervous plane, and the lateral femoral cutaneous nerve.
 
-Coming later: Smith-Petersen (anterior), Watson-Jones (anterolateral), Hardinge (lateral) and Ludloff (medial).
+Coming later: Watson-Jones (anterolateral), Hardinge (lateral) and Ludloff (medial).
 
 ## Image credits
 

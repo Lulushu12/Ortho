@@ -29,7 +29,8 @@ user writes in the app, which live only on the device (localStorage
 - `src/content/anatomy/` is the Hip Anatomy Atlas (phase 1: blood supply,
   trabeculae, linking to Garden; phase 2 in progress: osteology and angles,
   capsule and ligaments, nerves, surgical approaches one at a
-  time: posterior done, then anterior, anterolateral, lateral, medial). The sweep skips it.
+  time: posterior and anterior done, then anterolateral, lateral,
+  medial). The sweep skips it.
 - `src/content/notes/how-to-add-content.md` documents the content format for
   the user; keep it in step with the renderer.
 
