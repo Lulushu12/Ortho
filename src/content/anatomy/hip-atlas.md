@@ -21,9 +21,13 @@ Diagrams are schematic and drawn for this app. Plates from Gray's Anatomy (1918)
 5. [Trabecular architecture](anatomy/hip-trabecular-architecture): the lines you read on an AP hip, and Ward's triangle.
 6. [Garden classification](classifications/garden-classification-femoral-neck): putting both together on a femoral neck fracture.
 
-## Coming later
+## Surgical approaches
 
-The surgical approaches (Smith-Petersen, Watson-Jones, Hardinge, posterior, Ludloff) with their intervals and structures at risk.
+Read these after the nerves section: each approach is defined by the plane it uses and the nerve it puts at risk.
+
+1. [Posterior approach](anatomy/hip-approach-posterior): the workhorse for arthroplasty, and the sciatic nerve behind the short rotators.
+
+Coming later: Smith-Petersen (anterior), Watson-Jones (anterolateral), Hardinge (lateral) and Ludloff (medial).
 
 ## Image credits
 
