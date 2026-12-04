@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 900" width="460" height="900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Proximal femoral angles and offset</title>
+  <desc>Two schematic views of a right femur. A, front (AP) view: the neck-shaft angle between the neck axis and the shaft axis, about 130 degrees in adults, and the femoral offset, the perpendicular distance from the centre of the head to the shaft axis. B, view from above: femoral anteversion, the angle between the neck axis and the posterior condylar axis of the knee, about 10 to 15 degrees in adults.</desc>
+  <defs>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .faint { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .axis { stroke: #60a5fa; stroke-width: 1.8; stroke-dasharray: 6 4; fill: none; vector-effect: non-scaling-stroke; }
+      .ref { stroke: #8b98b3; stroke-width: 1.4; stroke-dasharray: 3 4; fill: none; vector-effect: non-scaling-stroke; }
+      .arc { stroke: #f59e0b; stroke-width: 2.2; fill: none; vector-effect: non-scaling-stroke; }
+      .dim { stroke: #a78bfa; stroke-width: 2; fill: none; vector-effect: non-scaling-stroke; }
+      .val { fill: #f59e0b; font-weight: 700; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="900" rx="10" fill="#131c2e"/>
+
+  <!-- A: front view -->
+  <text class="head" x="18" y="28">A  Front view (AP)</text>
+  <!--
+    Same local femur as the other hip figures: head centre (130,70), r 28,
+    neck axis 40 deg below horizontal, shaft axis x = 62. The axes meet at
+    (62,127.1), giving a 130 deg neck-shaft angle.
+  -->
+  <g transform="translate(32,-34) scale(2)">
+    <path class="bone" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <!-- shaft axis -->
+    <line class="axis" x1="62" y1="44" x2="62" y2="204"/>
+    <!-- neck axis, through the head centre -->
+    <line class="axis" x1="157.6" y1="46.9" x2="50.5" y2="136.8"/>
+    <circle cx="130" cy="70" r="1.8" fill="#60a5fa"/>
+    <!-- neck-shaft angle, measured on the medial side -->
+    <path class="arc" d="M62,145.1 A18,18 0 0 0 75.8,115.5"/>
+    <text class="val" x="80" y="146" font-size="8">130°</text>
+    <!-- offset: head centre to shaft axis -->
+    <line class="dim" x1="62" y1="70" x2="130" y2="70"/>
+    <line class="dim" x1="62" y1="65" x2="62" y2="75"/>
+    <line class="dim" x1="130" y1="65" x2="130" y2="75"/>
+    <text x="78" y="64" fill="#a78bfa" font-size="7" font-weight="700">Offset</text>
+  </g>
+
+  <!-- B: view from above -->
+  <text class="head" x="18" y="418">B  From above (axial)</text>
+  <text x="442" y="636" fill="#8b98b3" font-size="12" text-anchor="end">Anterior is up, medial is right</text>
+  <!--
+    Looking down the right femur, anterior up, medial right. The neck axis
+    runs 15 deg anterior to the posterior condylar axis.
+  -->
+  <g transform="translate(5,318) scale(1.8)">
+    <!-- distal femur (knee) seen through the shaft -->
+    <path class="faint" d="M50,140 C50,116 64,108 82,110 Q100,120 118,111 C136,108 150,118 150,140 A20,20 0 0 1 130,160 C118,160 112,148 100,148 C88,148 82,160 70,160 A20,20 0 0 1 50,140 Z"/>
+    <!-- posterior condylar axis -->
+    <line class="ref" x1="36" y1="160" x2="200" y2="160"/>
+    <!-- proximal femur: greater trochanter, neck, head -->
+    <path class="bone" d="M69.3,78.2 L136.9,60.1 L143.7,85.2 L76.1,103.4 Z"/>
+    <circle class="bone" cx="70" cy="92" r="15"/>
+    <circle class="bone" cx="150" cy="70" r="22"/>
+    <!-- neck axis and a reference line parallel to the condylar axis -->
+    <line class="axis" x1="66" y1="92.9" x2="196" y2="58.1"/>
+    <line class="ref" x1="90.1" y1="86.1" x2="200" y2="86.1"/>
+    <path class="arc" d="M190.1,86.1 A100,100 0 0 0 186.7,60.2"/>
+    <text class="val" x="194" y="77" font-size="7.5">15°</text>
+  </g>
+
+  <!-- Key -->
+  <g transform="translate(18,676)">
+    <line x1="0" y1="0" x2="24" y2="0" class="axis"/>
+    <text class="key" x="34" y="5">Neck axis and shaft axis</text>
+    <line x1="0" y1="24" x2="24" y2="24" class="arc"/>
+    <text class="key" x="34" y="29">Neck-shaft angle: about 130° in adults.</text>
+    <text class="key2" x="34" y="45">Coxa vara below about 120°, coxa valga above about 135°.</text>
+    <line x1="0" y1="68" x2="24" y2="68" class="dim"/>
+    <text class="key" x="34" y="73">Offset: head centre to shaft axis, about 40 to 45 mm</text>
+    <line x1="0" y1="96" x2="24" y2="96" class="arc"/>
+    <text class="key" x="34" y="101">Anteversion: neck axis against the posterior</text>
+    <text class="key" x="34" y="117">condylar axis, about 10 to 15° in adults</text>
+    <line x1="0" y1="140" x2="24" y2="140" class="ref"/>
+    <text class="key" x="34" y="145">Posterior condylar axis (knee) and its parallel</text>
+    <text class="key2" x="0" y="190">Schematic, right femur. Angles drawn true, lengths not to scale.</text>
+  </g>
+</svg>

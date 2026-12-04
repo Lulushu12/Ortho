@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1230" width="460" height="1230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Direct lateral (Hardinge) approach to the hip</title>
+  <desc>Two schematic layers of the direct lateral approach to a right hip, seen from the side, front to the right. A, superficial: a straight incision centred on the greater trochanter, with the fascia lata split in line. B, deep: the anterior part of gluteus medius is split off in line with its fibres, no more than about 5 cm above the tip of the greater trochanter, and lifted forward in one sleeve with the anterior part of vastus lateralis. Gluteus minimus and the anterior capsule lie beneath. The superior gluteal nerve crosses gluteus medius about 5 cm above the trochanter tip.</desc>
+  <!-- New side-view geometry, drawn in page units: greater trochanter tip at (200,168) in each panel; 5 cm is drawn as 70 units. -->
+  <defs>
+    <path id="ilium" d="M40,20 C120,0 300,0 400,40 L370,150 C300,140 230,150 200,170 L150,170 C110,140 70,100 40,20 Z"/>
+    <path id="femurL" d="M150,190 C160,170 200,165 235,175 C255,185 258,205 250,225 L246,390 L170,390 L168,240 C160,225 148,210 150,190 Z"/>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; }
+      .pel { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; }
+      .musc { fill: #5b3a5e; fill-opacity: 0.8; stroke: #b48ab8; stroke-width: 1; }
+      .mus { fill: #7c3a2d; fill-opacity: 0.8; stroke: #c2715f; stroke-width: 1; }
+      .min { fill: #3f2d55; fill-opacity: 0.9; stroke: #9f84c4; stroke-width: 1; }
+      .fascia { fill: #cbd5e1; fill-opacity: 0.16; stroke: #cbd5e1; stroke-opacity: 0.5; stroke-width: 1; }
+      .cut { fill: none; stroke: #e6ecf7; stroke-width: 1.6; stroke-dasharray: 3 4; }
+      .incision { fill: none; stroke: #f59e0b; stroke-width: 3.4; stroke-linecap: round; }
+      .nerve { fill: none; stroke: #facc15; stroke-width: 3; stroke-linecap: round; }
+      .capsule { fill: #e6ecf7; fill-opacity: 0.14; stroke: #e6ecf7; stroke-opacity: 0.6; stroke-width: 1.2; }
+      .dim { fill: none; stroke: #a78bfa; stroke-width: 2; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .sub { fill: #8b98b3; font-size: 12px; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="1230" rx="10" fill="#131c2e"/>
+
+  <!-- A: superficial -->
+  <text class="head" x="18" y="28">A  Superficial</text>
+  <text class="sub" x="18" y="46">From the side, front of the patient to the right</text>
+  <g transform="translate(0,62)">
+    <use href="#ilium" class="pel"/>
+    <use href="#femurL" class="bone"/>
+    <path class="musc" d="M60,40 L380,60 L245,200 L170,205 Z"/>
+    <path class="mus" d="M168,230 L250,228 L262,390 L160,390 Z"/>
+    <!-- fascia lata over the trochanter and vastus lateralis -->
+    <path class="fascia" d="M130,140 L285,140 L290,390 L125,390 Z"/>
+    <path class="incision" d="M205,110 L205,340"/>
+    <g class="num">
+      <g transform="translate(228,128)"><circle r="9"/><text>1</text></g>
+      <g transform="translate(110,70)"><circle r="9"/><text>2</text></g>
+      <g transform="translate(150,330)"><circle r="9"/><text>3</text></g>
+      <g transform="translate(232,300)"><circle r="9"/><text>4</text></g>
+    </g>
+  </g>
+  <text x="430" y="90" fill="#8b98b3" font-size="12" text-anchor="end">front →</text>
+
+  <!-- B: deep -->
+  <text class="head" x="18" y="488">B  Deep</text>
+  <text class="sub" x="18" y="506">Anterior sleeve lifted forward, nerve 5 cm up</text>
+  <g transform="translate(0,522)">
+    <use href="#ilium" class="pel"/>
+    <use href="#femurL" class="bone"/>
+    <!-- gluteus minimus and the anterior capsule, exposed in the gap -->
+    <path class="min" d="M200,96 L300,96 L262,200 L214,196 Z"/>
+    <ellipse class="capsule" cx="250" cy="182" rx="30" ry="22"/>
+    <path class="cut" d="M232,170 L270,196 M240,196 L262,166"/>
+    <!-- posterior two thirds of gluteus medius, left on the trochanter -->
+    <path class="musc" d="M60,40 L270,50 L225,200 L170,205 Z"/>
+    <!-- posterior vastus lateralis, left in place -->
+    <path class="mus" d="M168,230 L222,229 L226,390 L160,390 Z"/>
+    <!-- the anterior sleeve: anterior gluteus medius and vastus lateralis in continuity, lifted forward -->
+    <path class="musc" d="M300,98 L392,62 L404,74 L332,206 L302,206 Z" style="fill-opacity:0.65"/>
+    <path class="mus" d="M302,206 L332,206 L344,232 L352,340 L300,340 L296,232 Z" style="fill-opacity:0.65"/>
+    <path d="M300,110 L284,104 M306,150 L290,148 M300,260 L284,260 M300,300 L284,302" stroke="#e6ecf7" stroke-width="1"/>
+    <!-- the split lines -->
+    <path class="cut" d="M225,200 L258,98 M222,229 L226,340"/>
+    <!-- superior gluteal nerve, about 5 cm above the trochanter tip -->
+    <path class="nerve" d="M70,98 C150,96 220,96 290,96"/>
+    <path class="dim" d="M142,98 L142,168 M136,98 L148,98 M136,168 L148,168"/>
+    <text x="134" y="138" fill="#a78bfa" font-size="12" font-weight="700" text-anchor="end">5 cm</text>
+    <circle cx="200" cy="168" r="3" fill="#e6ecf7"/>
+    <g class="num">
+      <g transform="translate(110,60)"><circle r="9"/><text>2</text></g>
+      <g transform="translate(372,124)"><circle r="9"/><text>5</text></g>
+      <g transform="translate(274,124)"><circle r="9"/><text>6</text></g>
+      <g transform="translate(250,224)"><circle r="9"/><text>7</text></g>
+      <g transform="translate(112,112)"><circle r="9"/><text>8</text></g>
+    </g>
+  </g>
+
+  <!-- Key -->
+  <g transform="translate(18,940)">
+    <g class="num"><g transform="translate(9,0)"><circle r="9"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Incision: straight, centred on the greater trochanter</text>
+    <g class="num"><g transform="translate(9,28)"><circle r="9"/><text>2</text></g></g>
+    <text class="key" x="28" y="33">Gluteus medius (superior gluteal nerve)</text>
+    <g class="num"><g transform="translate(9,56)"><circle r="9"/><text>3</text></g></g>
+    <text class="key" x="28" y="61">Fascia lata, split in line with the incision</text>
+    <g class="num"><g transform="translate(9,84)"><circle r="9"/><text>4</text></g></g>
+    <text class="key" x="28" y="89">Vastus lateralis (femoral nerve)</text>
+    <g class="num"><g transform="translate(9,112)"><circle r="9"/><text>5</text></g></g>
+    <text class="key" x="28" y="117">Anterior sleeve: front of gluteus medius and</text>
+    <text class="key" x="28" y="133">vastus lateralis in one piece, lifted forward</text>
+    <g class="num"><g transform="translate(9,156)"><circle r="9"/><text>6</text></g></g>
+    <text class="key" x="28" y="161">Gluteus minimus</text>
+    <g class="num"><g transform="translate(9,184)"><circle r="9"/><text>7</text></g></g>
+    <text class="key" x="28" y="189">Anterior capsule, opened</text>
+    <g class="num"><g transform="translate(9,212)"><circle r="9"/><text>8</text></g></g>
+    <text class="key" x="28" y="217">Superior gluteal nerve, about 5 cm above the tip</text>
+    <text class="key2" x="0" y="262">Schematic, right hip. Not to scale, except the 5 cm.</text>
+  </g>
+</svg>

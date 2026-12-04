@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1330" width="460" height="1330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Anterior (Smith-Petersen) approach to the hip</title>
+  <desc>Two schematic layers of the anterior approach to a right hip, seen from the front with the patient supine. A, superficial: the incision runs along the front of the iliac crest to the anterior superior iliac spine and then straight down the thigh; the interval is between sartorius, supplied by the femoral nerve, and tensor fasciae latae, supplied by the superior gluteal nerve; the lateral femoral cutaneous nerve crosses this interval and the ascending branch of the lateral femoral circumflex artery crosses it deep. B, deep: sartorius is retracted medially and tensor fasciae latae laterally; the deep interval is between rectus femoris, supplied by the femoral nerve, and gluteus medius, supplied by the superior gluteal nerve; rectus femoris is detached from the anterior inferior iliac spine and folded down, exposing the anterior capsule, which is opened.</desc>
+  <!--
+    Same local pelvis and femur as hip-nerves.svg, view A (from the front,
+    medial to the right). The lateral femoral cutaneous nerve and the
+    femoral nerve and vessels use the same paths.
+  -->
+  <defs>
+    <path id="femur" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <path id="pelvis" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C104,56 108,50 108,44 C106,38 102,36 98,36 C88,20 74,-4 58,-30 Z"/>
+    <path id="rim" d="M100.06,61.98 A31,31 0 1 1 158.1,83.1"/>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .pel { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .rimline { fill: none; stroke: #4a5d82; stroke-width: 2; vector-effect: non-scaling-stroke; }
+      .mus { fill: #7c3a2d; fill-opacity: 0.85; stroke: #c2715f; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .musb { fill: #6b4a2a; fill-opacity: 0.85; stroke: #c99a5f; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .cut { fill: none; stroke: #e6ecf7; stroke-width: 1.4; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+      .incision { fill: none; stroke: #f59e0b; stroke-width: 3.2; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .nerve { fill: none; stroke: #facc15; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .art { fill: none; stroke: #fb7185; stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+      .vein { fill: none; stroke: #60a5fa; stroke-width: 2.4; vector-effect: non-scaling-stroke; }
+      .deep { stroke-dasharray: 5 4; }
+      .capsule { fill: #e6ecf7; fill-opacity: 0.12; stroke: #e6ecf7; stroke-opacity: 0.6; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 6px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .sub { fill: #8b98b3; font-size: 12px; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="1330" rx="10" fill="#131c2e"/>
+  <clipPath id="clipA"><rect x="0" y="52" width="460" height="400"/></clipPath>
+  <clipPath id="clipB"><rect x="0" y="512" width="460" height="400"/></clipPath>
+
+  <!-- A: superficial -->
+  <text class="head" x="18" y="28">A  Superficial</text>
+  <text class="sub" x="18" y="46">From the front, patient supine</text>
+  <g clip-path="url(#clipA)"><g transform="translate(-6,118) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <use href="#femur" class="bone"/>
+    <!-- ascending branch of the LFCA, deep in the interval -->
+    <path class="art deep" d="M112,64 C92,58 72,52 50,44"/>
+    <!-- tensor fasciae latae (superior gluteal nerve): ASIS and front of the crest, down to the iliotibial band -->
+    <path class="musb" d="M38,-30 L66,-16 L56,104 L30,100 Z"/>
+    <!-- sartorius (femoral nerve): ASIS, down and medially across the thigh -->
+    <path class="mus" d="M64,-18 L76,-16 L160,212 L144,216 Z"/>
+    <!-- lateral femoral cutaneous nerve, crossing the interval -->
+    <path class="nerve" style="stroke-width:2.2" d="M102,-40 C94,-26 82,-14 76,-5 C70,20 60,60 54,120 L50,206"/>
+    <!-- femoral nerve and vessels, medial -->
+    <path class="nerve" style="stroke-width:3" d="M138,-40 C138,0 139,25 140,48 L140,206"/>
+    <path class="art" d="M152,-40 C151,10 152,40 156,90 S160,170 162,206"/>
+    <path class="vein" d="M164,-40 C163,10 164,40 168,90 S172,170 174,206"/>
+    <!-- ASIS -->
+    <circle cx="66" cy="-16" r="2.6" fill="#e6ecf7"/>
+    <!-- incision: along the crest to the ASIS, then straight down -->
+    <path class="incision" d="M20,-40 Q44,-24 64,-12 L62,120"/>
+    <g class="num">
+      <g transform="translate(26,-20)"><circle r="5"/><text>1</text></g>
+      <g transform="translate(118,150)"><circle r="5"/><text>2</text></g>
+      <g transform="translate(36,64)"><circle r="5"/><text>3</text></g>
+      <g transform="translate(86,22)"><circle r="5"/><text>4</text></g>
+      <g transform="translate(96,70)"><circle r="5"/><text>5</text></g>
+      <g transform="translate(150,16)"><circle r="5"/><text>6</text></g>
+    </g>
+  </g></g>
+  <text x="120" y="100" fill="#e6ecf7" font-size="12" font-weight="700">ASIS</text>
+
+  <!-- B: deep -->
+  <text class="head" x="18" y="488">B  Deep</text>
+  <text class="sub" x="18" y="506">Sartorius retracted medially, tensor fasciae latae laterally</text>
+  <g clip-path="url(#clipB)"><g transform="translate(-6,578) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <use href="#femur" class="bone"/>
+    <!-- anterior capsule (iliofemoral ligament), opened -->
+    <path class="capsule" d="M102,46 C118,42 140,46 156,62 L128,112 L100,124 L74,92 Z"/>
+    <path class="cut" d="M112,52 L98,118 M84,88 L134,100"/>
+    <!-- gluteus medius (superior gluteal nerve), lateral -->
+    <path class="musb" d="M30,-30 L62,-30 L74,40 L62,80 L36,76 Z"/>
+    <!-- rectus femoris (femoral nerve): detached from the AIIS and folded down -->
+    <path class="mus" d="M96,132 L114,132 L114,212 L96,212 Z"/>
+    <path class="mus" d="M100,40 L110,42 L108,50 L99,48 Z"/>
+    <path d="M96,132 L104,124 L114,132" fill="none" stroke="#e6ecf7" stroke-width="1" style="vector-effect:non-scaling-stroke"/>
+    <!-- sartorius and tensor fasciae latae, retracted -->
+    <path class="mus" d="M150,-30 L162,-30 L190,212 L176,214 Z"/>
+    <path class="musb" d="M4,-30 L22,-30 L18,212 L0,212 Z"/>
+    <!-- femoral nerve and vessels, medial -->
+    <path class="nerve" style="stroke-width:3" d="M138,-40 C138,0 139,25 140,48 L140,206"/>
+    <path class="art" d="M152,-40 C151,10 152,40 156,90 S160,170 162,206"/>
+    <g class="num">
+      <g transform="translate(48,20)"><circle r="5"/><text>7</text></g>
+      <g transform="translate(124,170)"><circle r="5"/><text>8</text></g>
+      <g transform="translate(110,74)"><circle r="5"/><text>9</text></g>
+      <g transform="translate(130,24)"><circle r="5"/><text>6</text></g>
+    </g>
+  </g></g>
+
+  <!-- Key -->
+  <g transform="translate(18,944)">
+    <g class="num"><g transform="translate(9,0) scale(2)"><circle r="5"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Incision: along the iliac crest to the ASIS,</text>
+    <text class="key" x="28" y="21">then straight down the thigh</text>
+    <g class="num"><g transform="translate(9,44) scale(2)"><circle r="5"/><text>2</text></g></g>
+    <text class="key" x="28" y="49">Sartorius (femoral nerve)</text>
+    <g class="num"><g transform="translate(9,72) scale(2)"><circle r="5"/><text>3</text></g></g>
+    <text class="key" x="28" y="77">Tensor fasciae latae (superior gluteal nerve)</text>
+    <g class="num"><g transform="translate(9,100) scale(2)"><circle r="5"/><text>4</text></g></g>
+    <text class="key" x="28" y="105">Lateral femoral cutaneous nerve: crosses the interval</text>
+    <g class="num"><g transform="translate(9,128) scale(2)"><circle r="5"/><text>5</text></g></g>
+    <text class="key" x="28" y="133">Ascending branch of the LFCA: crosses deep, ligate</text>
+    <g class="num"><g transform="translate(9,156) scale(2)"><circle r="5"/><text>6</text></g></g>
+    <text class="key" x="28" y="161">Femoral nerve, artery and vein: medial</text>
+    <g class="num"><g transform="translate(9,184) scale(2)"><circle r="5"/><text>7</text></g></g>
+    <text class="key" x="28" y="189">Gluteus medius (superior gluteal nerve)</text>
+    <g class="num"><g transform="translate(9,212) scale(2)"><circle r="5"/><text>8</text></g></g>
+    <text class="key" x="28" y="217">Rectus femoris (femoral nerve), detached and folded down</text>
+    <g class="num"><g transform="translate(9,240) scale(2)"><circle r="5"/><text>9</text></g></g>
+    <text class="key" x="28" y="245">Anterior capsule, opened</text>
+    <line x1="0" y1="272" x2="22" y2="272" class="art deep"/>
+    <text class="key2" x="28" y="276">Dashed: deeper than the muscles drawn over it</text>
+    <text class="key2" x="0" y="312">Schematic, right hip. Not to scale.</text>
+  </g>
+</svg>

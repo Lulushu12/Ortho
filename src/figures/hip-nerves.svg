@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1180" width="460" height="1180" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Nerves around the hip</title>
+  <desc>Two schematic views of a right hip. A, front: the lateral femoral cutaneous nerve passes under the inguinal ligament just medial to the anterior superior iliac spine; the femoral nerve runs under the ligament lateral to the femoral artery and vein, over the front of the joint; the obturator nerve runs down the pelvic wall to the obturator canal and out into the medial thigh. B, back: the sciatic nerve leaves the pelvis below piriformis and runs down over the short external rotators, between the greater trochanter and the ischial tuberosity; the superior gluteal nerve leaves above piriformis and runs laterally about 5 cm above the tip of the greater trochanter; the inferior gluteal nerve leaves below piriformis to supply gluteus maximus.</desc>
+  <!--
+    Same local pelvis and femur as hip-capsule-ligaments.svg (head centre
+    (130,70), r 28, medial to the right in the front view; the back view is
+    mirrored). 5 cm is about 58 local units at this scale (head radius 28 is
+    taken as 24 mm).
+  -->
+  <defs>
+    <path id="femur" d="M102,70 L76.3,91.6 C68,86 58,74 50,76 C42,78 38,88 40,104 L46,200 L78,200 L79,172 C86,168 96,160 92,152 C89,146 88,140 90,134 C93,126 96,122 99.5,119.2 L125.14,97.58 A28,28 0 1 0 102,70 Z"/>
+    <path id="pelvis" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C104,56 108,50 108,44 C106,38 102,36 98,36 C88,20 74,-4 58,-30 Z"/>
+    <path id="pelvisB" d="M58,-30 L182,-30 C178,6 172,38 168,58 L214,76 L214,98 L174,98 C168,112 162,132 158,152 L138,154 C132,134 126,116 120,104 C112,100 104,84 100,62 C99,52 96,42 92,30 C84,12 72,-8 58,-30 Z"/>
+    <path id="rim" d="M100.06,61.98 A31,31 0 1 1 158.1,83.1"/>
+    <style>
+      .bone { fill: #26344f; stroke: #9fb0cf; stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .pel { fill: #1b2740; stroke: #4a5d82; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+      .rimline { fill: none; stroke: #4a5d82; stroke-width: 2; vector-effect: non-scaling-stroke; }
+      .mus { fill: #7c3a2d; fill-opacity: 0.75; stroke: #c2715f; stroke-width: 1; vector-effect: non-scaling-stroke; }
+      .nerve { fill: none; stroke: #facc15; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .deep { stroke-dasharray: 5 4; }
+      .art { fill: none; stroke: #fb7185; stroke-width: 2.6; vector-effect: non-scaling-stroke; }
+      .vein { fill: none; stroke: #60a5fa; stroke-width: 2.6; vector-effect: non-scaling-stroke; }
+      .lig { fill: none; stroke: #8b98b3; stroke-width: 1.6; stroke-dasharray: 8 3 2 3; vector-effect: non-scaling-stroke; }
+      .dim { fill: none; stroke: #a78bfa; stroke-width: 1.8; vector-effect: non-scaling-stroke; }
+      .num circle { fill: #e6ecf7; }
+      .num text { fill: #131c2e; font-size: 6px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .head { fill: #e6ecf7; font-size: 14px; font-weight: 700; }
+      .key { fill: #e6ecf7; font-size: 13px; }
+      .key2 { fill: #8b98b3; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="460" height="1180" rx="10" fill="#131c2e"/>
+  <clipPath id="clipA"><rect x="0" y="40" width="460" height="392"/></clipPath>
+  <clipPath id="clipB"><rect x="0" y="470" width="460" height="372"/></clipPath>
+
+  <!-- A: front -->
+  <text class="head" x="18" y="28">A  From the front</text>
+  <g clip-path="url(#clipA)"><g transform="translate(-6,72) scale(1.75)">
+    <use href="#pelvis" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <ellipse cx="184" cy="124" rx="11" ry="17" fill="#131c2e" stroke="#4a5d82" stroke-width="1" style="vector-effect:non-scaling-stroke"/>
+    <use href="#femur" class="bone"/>
+    <!-- inguinal ligament, ASIS to pubic tubercle -->
+    <line class="lig" x1="64" y1="-13" x2="206" y2="74"/>
+    <!-- femoral vessels, medial to the nerve -->
+    <path class="art" d="M152,-40 C151,10 152,40 156,90 S160,170 162,206"/>
+    <path class="vein" d="M164,-40 C163,10 164,40 168,90 S172,170 174,206"/>
+    <!-- femoral nerve, lateral to the artery, fanning out below the ligament -->
+    <path class="nerve" style="stroke-width:3.4" d="M138,-40 C138,0 139,25 140,48"/>
+    <path class="nerve" style="stroke-width:1.6" d="M140,48 L124,96 M140,48 L134,118 M140,48 L146,122 M140,48 L118,78"/>
+    <!-- lateral femoral cutaneous nerve, under the ligament near the ASIS -->
+    <path class="nerve" style="stroke-width:2" d="M102,-40 C94,-26 82,-14 76,-5 C70,20 60,60 54,120 L50,206"/>
+    <!-- obturator nerve: pelvic wall (dashed, deep to bone), obturator canal, medial thigh -->
+    <path class="nerve deep" style="stroke-width:2.4" d="M198,-40 C194,20 190,64 186,106"/>
+    <path class="nerve" style="stroke-width:2.4" d="M186,106 C190,130 196,150 202,166 M202,166 L208,206 M202,166 L196,206"/>
+    <g class="num">
+      <g transform="translate(126,40)"><circle r="5"/><text>1</text></g>
+      <g transform="translate(64,40)"><circle r="5"/><text>2</text></g>
+      <g transform="translate(206,140)"><circle r="5"/><text>3</text></g>
+      <g transform="translate(176,24)"><circle r="5"/><text>4</text></g>
+    </g>
+  </g></g>
+
+  <!-- B: back (mirrored) -->
+  <text class="head" x="18" y="458">B  From behind</text>
+  <g clip-path="url(#clipB)"><g transform="translate(466,498) scale(-1.75,1.75)">
+    <use href="#pelvisB" class="pel"/>
+    <use href="#rim" class="rimline"/>
+    <use href="#femur" class="bone"/>
+    <!-- piriformis: sacrum to the tip of the greater trochanter -->
+    <path class="mus" d="M214,6 L214,26 L60,80 L54,72 Z"/>
+    <!-- short external rotators: gemelli and obturator internus, then quadratus femoris -->
+    <path class="mus" d="M176,94 L176,110 L70,104 L70,92 Z"/>
+    <path class="mus" d="M156,130 L154,148 L66,134 L66,120 Z"/>
+    <!-- superior gluteal nerve: above piriformis, laterally between gluteus medius and minimus -->
+    <path class="nerve" style="stroke-width:2.4" d="M196,4 C166,8 120,14 40,17 M96,15 L84,4 M66,16 L58,26"/>
+    <!-- about 5 cm from the tip of the greater trochanter -->
+    <path class="dim" d="M36,18 L36,76 M32,18 L40,18 M32,76 L40,76"/>
+    <!-- sciatic nerve: below piriformis, over the short rotators, between trochanter and tuberosity -->
+    <path class="nerve" style="stroke-width:5" d="M190,40 C164,80 132,116 124,150 L118,210"/>
+    <!-- inferior gluteal nerve: below piriformis, into gluteus maximus -->
+    <path class="nerve" style="stroke-width:2" d="M200,40 C196,54 186,64 174,70 M174,70 L166,62 M174,70 L166,78"/>
+    <g class="num">
+      <g transform="translate(136,136) scale(-1,1)"><circle r="5"/><text>5</text></g>
+      <g transform="translate(120,2) scale(-1,1)"><circle r="5"/><text>6</text></g>
+      <g transform="translate(186,78) scale(-1,1)"><circle r="5"/><text>7</text></g>
+      <g transform="translate(118,34) scale(-1,1)"><circle r="5"/><text>8</text></g>
+      <g transform="translate(110,112) scale(-1,1)"><circle r="5"/><text>9</text></g>
+    </g>
+  </g></g>
+  <text x="414" y="556" fill="#a78bfa" font-size="12" font-weight="700">5 cm</text>
+
+  <!-- Key -->
+  <g transform="translate(18,870)">
+    <g class="num"><g transform="translate(9,0) scale(2)"><circle r="5"/><text>1</text></g></g>
+    <text class="key" x="28" y="5">Femoral nerve (L2 to L4), lateral to the artery</text>
+    <g class="num"><g transform="translate(9,28) scale(2)"><circle r="5"/><text>2</text></g></g>
+    <text class="key" x="28" y="33">Lateral femoral cutaneous nerve (L2, L3)</text>
+    <g class="num"><g transform="translate(9,56) scale(2)"><circle r="5"/><text>3</text></g></g>
+    <text class="key" x="28" y="61">Obturator nerve (L2 to L4)</text>
+    <g class="num"><g transform="translate(9,84) scale(2)"><circle r="5"/><text>4</text></g></g>
+    <text class="key" x="28" y="89">Femoral artery and vein</text>
+    <g class="num"><g transform="translate(9,112) scale(2)"><circle r="5"/><text>5</text></g></g>
+    <text class="key" x="28" y="117">Sciatic nerve (L4 to S3)</text>
+    <g class="num"><g transform="translate(9,140) scale(2)"><circle r="5"/><text>6</text></g></g>
+    <text class="key" x="28" y="145">Superior gluteal nerve (L4 to S1)</text>
+    <g class="num"><g transform="translate(9,168) scale(2)"><circle r="5"/><text>7</text></g></g>
+    <text class="key" x="28" y="173">Inferior gluteal nerve (L5 to S2)</text>
+    <g class="num"><g transform="translate(9,196) scale(2)"><circle r="5"/><text>8</text></g></g>
+    <text class="key" x="28" y="201">Piriformis</text>
+    <g class="num"><g transform="translate(9,224) scale(2)"><circle r="5"/><text>9</text></g></g>
+    <text class="key" x="28" y="229">Short external rotators and quadratus femoris</text>
+    <line x1="0" y1="252" x2="22" y2="252" class="lig"/>
+    <text class="key2" x="28" y="256">Inguinal ligament</text>
+    <line x1="170" y1="252" x2="192" y2="252" class="nerve deep" style="stroke-width:2"/>
+    <text class="key2" x="198" y="256">Nerve deep to the pelvis</text>
+    <text class="key2" x="0" y="268" dy="14">Schematic, right hip. Not to scale, except the 5 cm.</text>
+  </g>
+</svg>
